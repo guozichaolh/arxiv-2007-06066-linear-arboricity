@@ -1,0 +1,1069 @@
+{
+  "runtime_sec": 4.457,
+  "phase_timings_sec": {
+    "part1_parity": 0.009,
+    "part2_global_kempe": 1.35,
+    "part3_i1_kempe": 1.086,
+    "part4_sparse23_structural": 2.011
+  },
+  "part1_parity_refutations": {
+    "gadgets_1port": {
+      "m6_2same": {
+        "n": 9,
+        "m": 12,
+        "root_vs_bridge": {
+          "('B', 'B_open')": true,
+          "('B', 'R_open')": false,
+          "('R', 'B_open')": false,
+          "('R', 'R_open')": true
+        }
+      },
+      "m6_1same1opp": {
+        "n": 9,
+        "m": 12,
+        "root_vs_bridge": {
+          "('B', 'B_open')": false,
+          "('B', 'R_open')": true,
+          "('R', 'B_open')": true,
+          "('R', 'R_open')": false
+        }
+      },
+      "p7_3same": {
+        "n": 10,
+        "m": 13,
+        "root_vs_bridge": {
+          "('B', 'B_open')": false,
+          "('B', 'R_open')": true,
+          "('R', 'B_open')": true,
+          "('R', 'R_open')": false
+        }
+      }
+    },
+    "G_15a": {
+      "n": 15,
+      "m": 23,
+      "degs": [
+        3,
+        3,
+        2,
+        3,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pairs_v3": [
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          9
+        ]
+      ],
+      "solvers": {
+        "cadical195": {
+          "bichrom": false,
+          "RR": true,
+          "BB": true
+        },
+        "glucose42": {
+          "bichrom": false,
+          "RR": true,
+          "BB": true
+        }
+      }
+    },
+    "2xG_15a": {
+      "n": 30,
+      "m": 46,
+      "refutes": [
+        "DiffSlot_matching_T_plus_IS",
+        "both_v2_same_v3"
+      ],
+      "pairs_v3_count": 12,
+      "pairs_v2_both": [
+        [
+          2,
+          17
+        ]
+      ],
+      "solvers": {
+        "cadical195": {
+          "v3_same_only_sat": true,
+          "both_v2_same_v3_sat": false
+        },
+        "glucose42": {
+          "v3_same_only_sat": true,
+          "both_v2_same_v3_sat": false
+        }
+      }
+    },
+    "C3_001": {
+      "n": 21,
+      "m": 33,
+      "refutes": [
+        "U_signed"
+      ],
+      "pairs_same": [
+        [
+          5,
+          6
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          1,
+          15
+        ]
+      ],
+      "pairs_opp": [
+        [
+          7,
+          8
+        ],
+        [
+          19,
+          20
+        ]
+      ],
+      "solvers": {
+        "cadical195": {
+          "u_signed_sat": false
+        },
+        "glucose42": {
+          "u_signed_sat": false
+        }
+      }
+    },
+    "G_23": {
+      "n": 23,
+      "m": 35,
+      "refutes": [
+        "U_same",
+        "DiffSlot_matching_T_only"
+      ],
+      "pairs_same": [
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          1,
+          16
+        ]
+      ],
+      "solvers": {
+        "cadical195": {
+          "u_same_v3_only_sat": false
+        },
+        "glucose42": {
+          "u_same_v3_only_sat": false
+        }
+      }
+    }
+  },
+  "part2_global_kempe": {
+    "benchmarks": {
+      "G8": {
+        "n": 8,
+        "m": 12,
+        "tested": 21,
+        "kinds": {
+          "OPEN": 21
+        },
+        "max_len": 3,
+        "stuck": 0,
+        "c1_tested": 6,
+        "c1_all4": 0,
+        "c1_kinds": {
+          "OPEN": 6
+        }
+      },
+      "G?rfeg": {
+        "n": 8,
+        "m": 13,
+        "tested": 17,
+        "kinds": {
+          "OPEN": 17
+        },
+        "max_len": 3,
+        "stuck": 0,
+        "c1_tested": 8,
+        "c1_all4": 2,
+        "c1_kinds": {
+          "OPEN": 8
+        }
+      },
+      "I?Bed`gx?": {
+        "n": 10,
+        "m": 16,
+        "tested": 50,
+        "kinds": {
+          "OPEN": 50
+        },
+        "max_len": 5,
+        "stuck": 0,
+        "c1_tested": 6,
+        "c1_all4": 0,
+        "c1_kinds": {
+          "OPEN": 6
+        }
+      },
+      "I?BcrbgZ?": {
+        "n": 10,
+        "m": 17,
+        "tested": 80,
+        "kinds": {
+          "OPEN": 80
+        },
+        "max_len": 4,
+        "stuck": 0,
+        "c1_tested": 8,
+        "c1_all4": 2,
+        "c1_kinds": {
+          "OPEN": 8
+        }
+      },
+      "hkvst_8v": {
+        "n": 8,
+        "m": 13,
+        "tested": 16,
+        "kinds": {
+          "OPEN": 16
+        },
+        "max_len": 4,
+        "stuck": 0,
+        "c1_tested": 3,
+        "c1_all4": 2,
+        "c1_kinds": {
+          "OPEN": 3
+        }
+      },
+      "G_15a": {
+        "n": 15,
+        "m": 23,
+        "tested": 40,
+        "kinds": {
+          "OPEN": 40
+        },
+        "max_len": 2,
+        "stuck": 0,
+        "c1_tested": 15,
+        "c1_all4": 0,
+        "c1_kinds": {
+          "OPEN": 15
+        }
+      },
+      "G_23": {
+        "n": 23,
+        "m": 35,
+        "tested": 40,
+        "kinds": {
+          "OPEN": 40
+        },
+        "max_len": 2,
+        "stuck": 0,
+        "c1_tested": 15,
+        "c1_all4": 0,
+        "c1_kinds": {
+          "OPEN": 15
+        }
+      },
+      "K5_TwinC4": {
+        "n": 20,
+        "m": 30,
+        "tested": 40,
+        "kinds": {
+          "OPEN": 40
+        },
+        "max_len": 3,
+        "stuck": 0,
+        "c1_tested": 8,
+        "c1_all4": 3,
+        "c1_kinds": {
+          "OPEN": 8
+        }
+      },
+      "Oct_TwinC4": {
+        "n": 24,
+        "m": 36,
+        "tested": 40,
+        "kinds": {
+          "OPEN": 40
+        },
+        "max_len": 3,
+        "stuck": 0,
+        "c1_tested": 9,
+        "c1_all4": 3,
+        "c1_kinds": {
+          "OPEN": 9
+        }
+      },
+      "grid_4x4": {
+        "n": 16,
+        "m": 24,
+        "tested": 40,
+        "kinds": {
+          "OPEN": 40
+        },
+        "max_len": 2,
+        "stuck": 0,
+        "c1_tested": 15,
+        "c1_all4": 1,
+        "c1_kinds": {
+          "OPEN": 15
+        }
+      },
+      "grid_5x5": {
+        "n": 25,
+        "m": 40,
+        "tested": 40,
+        "kinds": {
+          "OPEN": 40
+        },
+        "max_len": 3,
+        "stuck": 0,
+        "c1_tested": 15,
+        "c1_all4": 8,
+        "c1_kinds": {
+          "OPEN": 15
+        }
+      }
+    },
+    "tight16": {
+      "tight16_0": {
+        "n": 16,
+        "m": 29,
+        "c1_tested": 15,
+        "all4": 13,
+        "kinds": {
+          "OPEN": 15
+        }
+      },
+      "tight16_1": {
+        "n": 16,
+        "m": 29,
+        "c1_tested": 15,
+        "all4": 15,
+        "kinds": {
+          "OPEN": 15
+        }
+      },
+      "tight16_2": {
+        "n": 16,
+        "m": 29,
+        "c1_tested": 15,
+        "all4": 15,
+        "kinds": {
+          "OPEN": 15
+        }
+      },
+      "tight16_3": {
+        "n": 16,
+        "m": 29,
+        "c1_tested": 15,
+        "all4": 15,
+        "kinds": {
+          "OPEN": 15
+        }
+      },
+      "tight16_4": {
+        "n": 16,
+        "m": 29,
+        "c1_tested": 15,
+        "all4": 15,
+        "kinds": {
+          "OPEN": 15
+        }
+      }
+    },
+    "negative_controls": {
+      "K5-e": {
+        "n": 5,
+        "m": 9,
+        "tested": 6,
+        "kinds": {
+          "STUCK": 6
+        }
+      },
+      "K5_sub1": {
+        "n": 6,
+        "m": 11,
+        "tested": 6,
+        "kinds": {
+          "STUCK": 6
+        }
+      },
+      "K4,4-e": {
+        "n": 8,
+        "m": 15,
+        "tested": 45,
+        "kinds": {
+          "STUCK": 36,
+          "OPEN": 9
+        }
+      },
+      "K4,4_sub1": {
+        "n": 9,
+        "m": 17,
+        "tested": 45,
+        "kinds": {
+          "STUCK": 36,
+          "CLOSED": 9
+        }
+      }
+    },
+    "random_200_diverse": {
+      "graphs": 200,
+      "colorings_tested": 2000,
+      "kinds": {
+        "OPEN": 2000
+      },
+      "max_len": 10,
+      "stuck": 0
+    },
+    "closed_witnesses": [
+      {
+        "name": "rnd_11_sample_22",
+        "n": 13,
+        "m": 23,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "col": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "c0": 1,
+        "cycles": [
+          [
+            1,
+            [
+              1,
+              5,
+              6
+            ],
+            [
+              1,
+              4,
+              2
+            ]
+          ]
+        ],
+        "flip_edges": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "flip_len": 4,
+        "cyc_edge_overlap": 1
+      },
+      {
+        "name": "rnd_37_sample_8",
+        "n": 12,
+        "m": 21,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "col": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "c0": 1,
+        "cycles": [
+          [
+            0,
+            [
+              3,
+              5,
+              6
+            ],
+            [
+              2,
+              4,
+              3
+            ]
+          ]
+        ],
+        "flip_edges": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "flip_len": 4,
+        "cyc_edge_overlap": 1
+      }
+    ]
+  },
+  "part3_i1_kempe": {
+    "benchmarks": {
+      "G8": {
+        "tested": 32,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 2
+      },
+      "G?rfeg": {
+        "tested": 12,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 4
+      },
+      "I?Bed`gx?": {
+        "tested": 15,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 1
+      },
+      "I?BcrbgZ?": {
+        "tested": 15,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 1
+      },
+      "hkvst_8v": {
+        "tested": 12,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 4
+      },
+      "G_15a": {
+        "tested": 15,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 2
+      },
+      "G_23": {
+        "tested": 15,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 2
+      },
+      "K5_TwinC4": {
+        "tested": 80,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 2
+      },
+      "Oct_TwinC4": {
+        "tested": 96,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 2
+      },
+      "grid_4x4": {
+        "tested": 60,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 2
+      },
+      "grid_5x5": {
+        "tested": 60,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 2
+      },
+      "K5_TwinC4_minus_twins": {
+        "tested": 80,
+        "fail_simple": 0,
+        "fail_trail": 0,
+        "max_len": 2
+      }
+    },
+    "hard_random_200": {
+      "tested": 769,
+      "fail_simple": 0,
+      "fail_trail": 0,
+      "max_len": 10
+    },
+    "bottleneck_witnesses": {
+      "g82": {
+        "n": 14,
+        "m": 25,
+        "is_2deg": true,
+        "simple_ok": false,
+        "trail_ok": true,
+        "trail_len": 12
+      },
+      "g82_TwinC4": {
+        "n": 16,
+        "m": 29,
+        "is_2deg": true,
+        "simple_ok": false,
+        "trail_ok": true,
+        "trail_len": 10
+      },
+      "2x_g82_sparse23": {
+        "n": 27,
+        "m": 50,
+        "is_2deg": false,
+        "is_23_sparse": true,
+        "simple_ok": false,
+        "trail_ok": true,
+        "trail_len": 11
+      },
+      "3x_g82_40v_sparse23": {
+        "n": 40,
+        "m": 75,
+        "is_2deg": false,
+        "is_23_sparse": true,
+        "combos": {
+          "s2=0,s3=0": {
+            "simple_ok": false,
+            "trail_ok": true,
+            "trail_len": 25
+          },
+          "s2=0,s3=1": {
+            "simple_ok": false,
+            "trail_ok": true,
+            "trail_len": 20
+          },
+          "s2=1,s3=0": {
+            "simple_ok": false,
+            "trail_ok": true,
+            "trail_len": 20
+          },
+          "s2=1,s3=1": {
+            "simple_ok": false,
+            "trail_ok": true,
+            "trail_len": 20
+          }
+        }
+      }
+    }
+  },
+  "part4_sparse23_and_structural": {
+    "sparse23_delta3": {
+      "graphs_tested": 298,
+      "la2_pass": 298,
+      "la3_count": 0,
+      "la3_witnesses": [],
+      "kempe_colorings_tested": 520,
+      "kempe_kinds": {
+        "OPEN": 520
+      },
+      "kempe_stuck_count": 0,
+      "kempe_stuck_witnesses": []
+    },
+    "c1_structural_2deg": {
+      "count": 200,
+      "best_kind_hist": {
+        "OPEN": 85,
+        "CLOSED": 115
+      },
+      "best_len_hist": {
+        "1": 5,
+        "2": 12,
+        "3": 27,
+        "4": 152,
+        "5": 3,
+        "6": 1
+      },
+      "best_inter_hist": {
+        "1": 200
+      },
+      "one_cycle_edge_breakdown": {
+        "open_simple": 195,
+        "closed_simple_only": 5,
+        "trail_only": 0,
+        "none": 0
+      }
+    },
+    "c1_structural_sparse23": {
+      "count": 100,
+      "best_kind_hist": {
+        "OPEN": 72,
+        "CLOSED": 28
+      },
+      "best_len_hist": {
+        "1": 8,
+        "2": 20,
+        "3": 17,
+        "4": 49,
+        "5": 4,
+        "6": 2
+      },
+      "best_inter_hist": {
+        "1": 100
+      },
+      "one_cycle_edge_breakdown": {
+        "open_simple": 100,
+        "closed_simple_only": 0,
+        "trail_only": 0,
+        "none": 0
+      }
+    },
+    "closed_witness_diagnostics": [
+      {
+        "name": "rnd_11_sample_22",
+        "orig_cyc_len": 3,
+        "valid_open_hitting_cyc": 74,
+        "breaks_original_cyc": 44,
+        "moves_to_1step_open_reducible": 44,
+        "post_open_outcomes": {
+          "c=2,lens=[4, 6]": 4,
+          "c=1,lens=[11]": 2,
+          "c=1,lens=[7]": 4,
+          "c=2,lens=[6, 4]": 2,
+          "c=1,lens=[6]": 4,
+          "c=3,lens=[3, 8, 7]": 2,
+          "c=1,lens=[3]": 4,
+          "c=1,lens=[5]": 6,
+          "c=2,lens=[9, 5]": 2,
+          "c=1,lens=[8]": 6,
+          "c=1,lens=[9]": 4,
+          "c=1,lens=[12]": 4,
+          "c=2,lens=[3, 4]": 2,
+          "c=3,lens=[3, 4, 13]": 2,
+          "c=2,lens=[7, 13]": 2,
+          "c=2,lens=[3, 5]": 2,
+          "c=3,lens=[3, 5, 8]": 2,
+          "c=2,lens=[5, 8]": 2,
+          "c=2,lens=[3, 9]": 2,
+          "c=3,lens=[3, 9, 4]": 2,
+          "c=2,lens=[9, 4]": 2,
+          "c=1,lens=[4]": 4,
+          "c=1,lens=[10]": 6,
+          "c=2,lens=[4, 10]": 2
+        }
+      },
+      {
+        "name": "rnd_37_sample_8",
+        "orig_cyc_len": 3,
+        "valid_open_hitting_cyc": 44,
+        "breaks_original_cyc": 18,
+        "moves_to_1step_open_reducible": 18,
+        "post_open_outcomes": {
+          "c=2,lens=[3, 5]": 2,
+          "c=1,lens=[8]": 2,
+          "c=1,lens=[6]": 2,
+          "c=1,lens=[12]": 4,
+          "c=2,lens=[5, 4]": 2,
+          "c=2,lens=[6, 3]": 6,
+          "c=2,lens=[9, 3]": 2,
+          "c=2,lens=[3, 4]": 2,
+          "c=1,lens=[7]": 4,
+          "c=1,lens=[11]": 4,
+          "c=3,lens=[5, 4, 8]": 2,
+          "c=3,lens=[5, 4, 7]": 2,
+          "c=2,lens=[10, 3]": 2,
+          "c=2,lens=[11, 3]": 2,
+          "c=3,lens=[6, 3, 3]": 2,
+          "c=1,lens=[10]": 2,
+          "c=2,lens=[7, 3]": 2
+        }
+      }
+    ]
+  }
+}
