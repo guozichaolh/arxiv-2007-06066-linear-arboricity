@@ -1,0 +1,11 @@
+PROGRESS (arxiv-2007.06066, lead): Lean 4 kernel-verified partial result, maximal case.
+
+Theorems (no sorry, axioms only propext/Classical.choice/Quot.sound):
+ - maximal_two_degenerate_la_eq_two: every 2-degenerate G on Fin n (n>=2) with exactly 2n-3 edges and maxDegree in {3,4} has linearArboricity G = 2.
+ - maximal_two_degenerate_I1: the I1 property (a degree-2 vertex v with neighbours u1,u2 admits a linear 2-coloring with c(vu1) != c(vu2)) for all such maximal 2-degenerate graphs with maxDegree <= 4.
+
+Method: induct by peeling a degree-2 vertex; a 10-state / 76-transition frontier-state certificate (generated from an exact BFS closure of 33 canonical states) is checked by decide, and a soundness lemma shows each transition is realised by actual linear colourings.
+
+Files (MaximalTwoDegenerate_cert/core/.lean + generators): https://github.com/guozichaolh/ai-math-research-results/tree/main/04-arxiv-2007-06066
+This does NOT yet settle non-maximal graphs (m < 2n-3); that remains the open part and is the next target. Lease kept open.
+Commit: 699846c

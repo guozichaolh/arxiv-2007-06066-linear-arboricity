@@ -1,0 +1,11 @@
+lease.json
+lean/build/
+*.olean
+*.ilean
+*.olean.server
+*.olean.private
+scripts/__pycache__/
+__pycache__/
+*.pyc
+*.tmp
+lean/tmp*.lean

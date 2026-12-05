@@ -1,0 +1,507 @@
+{
+  "total_runtime_sec": 6.031,
+  "part1_sec": 1.237,
+  "part2_sec": 0.791,
+  "part3_sec": 4.003,
+  "part1_33state_anatomy": {
+    "total_states": 33,
+    "invariant_summary": {
+      "DiffSlot": {
+        "nonvacuous": 31,
+        "passed": 31,
+        "failed": 0,
+        "failing_shapes": []
+      },
+      "SameSlot": {
+        "nonvacuous": 31,
+        "passed": 31,
+        "failed": 0,
+        "failing_shapes": []
+      },
+      "SameSlot_NoPath": {
+        "nonvacuous": 31,
+        "passed": 31,
+        "failed": 0,
+        "failing_shapes": []
+      },
+      "Prescribe3Slots": {
+        "nonvacuous": 28,
+        "passed": 28,
+        "failed": 0,
+        "failing_shapes": []
+      },
+      "Prescribe4Slots": {
+        "nonvacuous": 28,
+        "passed": 0,
+        "failed": 28,
+        "failing_shapes": [
+          [
+            "(1, 1, 1, 1, 2)",
+            "0x1ddb7",
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            "(1, 1, 1, 1, 2)",
+            "0x1bd6f",
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            "(1, 1, 1, 1, 2)",
+            "0x1bbfb",
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            "(1, 1, 1, 1, 2)",
+            "0x1bbdf",
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            "(1, 1, 1, 1, 2)",
+            "0x1ffb7",
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            "(1, 1, 1, 1, 2)",
+            "0x1dfbf",
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                1
+              ]
+            ]
+          ]
+        ]
+      },
+      "FreeFromV3": {
+        "nonvacuous": 31,
+        "passed": 31,
+        "failed": 0,
+        "failing_shapes": []
+      },
+      "Forbid2Pairs": {
+        "nonvacuous": 28,
+        "passed": 28,
+        "failed": 0,
+        "failing_shapes": []
+      },
+      "Forbid3Pairs": {
+        "nonvacuous": 28,
+        "passed": 28,
+        "failed": 0,
+        "failing_shapes": []
+      }
+    },
+    "prescribe4_coverage_on_11112": {
+      "(0, 0, 0, 0)": {
+        "states_present": 0,
+        "total_states": 28
+      },
+      "(0, 0, 0, 1)": {
+        "states_present": 28,
+        "total_states": 28
+      },
+      "(0, 0, 1, 0)": {
+        "states_present": 28,
+        "total_states": 28
+      },
+      "(0, 0, 1, 1)": {
+        "states_present": 28,
+        "total_states": 28
+      },
+      "(0, 1, 0, 0)": {
+        "states_present": 28,
+        "total_states": 28
+      },
+      "(0, 1, 0, 1)": {
+        "states_present": 28,
+        "total_states": 28
+      },
+      "(0, 1, 1, 0)": {
+        "states_present": 28,
+        "total_states": 28
+      },
+      "(0, 1, 1, 1)": {
+        "states_present": 28,
+        "total_states": 28
+      }
+    },
+    "minimal_antichain_sizes": {
+      "(3, 3)": 1,
+      "(2, 2, 2)": 1,
+      "(1, 1, 2, 2)": 2,
+      "(1, 1, 1, 1, 2)": 6,
+      "(1, 1, 1, 1, 1, 1)": 0
+    },
+    "minimal_antichain_total": 10,
+    "minimal_antichain_masks": {
+      "(3, 3)": [
+        {
+          "mask_hex": "0x1",
+          "popcount": 1
+        }
+      ],
+      "(2, 2, 2)": [
+        {
+          "mask_hex": "0x7",
+          "popcount": 3
+        }
+      ],
+      "(1, 1, 2, 2)": [
+        {
+          "mask_hex": "0x7e",
+          "popcount": 6
+        },
+        {
+          "mask_hex": "0xde",
+          "popcount": 6
+        }
+      ],
+      "(1, 1, 1, 1, 2)": [
+        {
+          "mask_hex": "0x1bd6f",
+          "popcount": 13
+        },
+        {
+          "mask_hex": "0x1ddb7",
+          "popcount": 13
+        },
+        {
+          "mask_hex": "0x1bbdf",
+          "popcount": 14
+        },
+        {
+          "mask_hex": "0x1bbfb",
+          "popcount": 14
+        },
+        {
+          "mask_hex": "0x1bdf7",
+          "popcount": 14
+        },
+        {
+          "mask_hex": "0x1d5ff",
+          "popcount": 14
+        }
+      ]
+    },
+    "minimal_antichain_closure_verified": true,
+    "minimal_antichain_closure_checks": 76
+  },
+  "part2_non_maximal": {
+    "total_non_maximal_graphs": 152,
+    "slot_var_sanity_sols_checked": 60,
+    "stats": {
+      "DiffSlot": {
+        "graphs_tested": 147,
+        "queries": 846,
+        "passed": 846,
+        "failed": 0
+      },
+      "SameSlot": {
+        "graphs_tested": 147,
+        "queries": 846,
+        "passed": 846,
+        "failed": 0
+      },
+      "Prescribe3Slots": {
+        "graphs_tested": 77,
+        "queries": 1968,
+        "passed": 1968,
+        "failed": 0
+      },
+      "DiffSlot_plus_I1": {
+        "graphs_tested": 147,
+        "queries": 1722,
+        "passed": 1722,
+        "failed": 0
+      },
+      "DiffSlot_plus_NoBlueMono": {
+        "graphs_tested": 147,
+        "queries": 739,
+        "passed": 739,
+        "failed": 0
+      },
+      "OrderedSlot_plus_NoBlueMono": {
+        "graphs_tested": 147,
+        "queries": 1478,
+        "passed": 1478,
+        "failed": 0
+      },
+      "DiffSlot_plus_SignNoMono": {
+        "graphs_tested": 114,
+        "queries": 2800,
+        "passed": 2800,
+        "failed": 0
+      }
+    },
+    "verified_failures": []
+  },
+  "part3_adversarial_search": {
+    "elapsed_sec": 4.003,
+    "graphs_tested": 1450,
+    "max_v4_ratio": 0.783,
+    "queries": {
+      "DiffSlot": 8606,
+      "SameSlot": 8606,
+      "Prescribe3Slots": 15952
+    },
+    "failed_counts": {
+      "DiffSlot": 0,
+      "SameSlot": 0,
+      "Prescribe3Slots": 0
+    },
+    "verified_failures": []
+  }
+}

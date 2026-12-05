@@ -1,0 +1,122 @@
+{
+  "elapsed_sec": 3.27,
+  "corpus_size": 670,
+  "stats": {
+    "I_2_both_pass": 3000,
+    "I_2_both_tested": 3000,
+    "I_3_all_fail": 220,
+    "I_3_all_pass": 1839,
+    "I_3_all_tested": 2059,
+    "I_deg3_nonlinked_pair_pass": 234,
+    "I_deg3_nonlinked_pair_tested": 234,
+    "I_signed_matching_both_pass": 3830,
+    "I_signed_matching_both_tested": 3830,
+    "I_signed_matching_mixed_pass": 3830,
+    "I_signed_matching_mixed_tested": 3830,
+    "I_signed_matching_opp_pass": 3830,
+    "I_signed_matching_opp_tested": 3830,
+    "I_signed_matching_same_pass": 3830,
+    "I_signed_matching_same_tested": 3830,
+    "all_but_one_deg2_bichrom_pass": 1488,
+    "all_but_one_deg2_bichrom_tested": 1488,
+    "all_deg2_bichrom_fail": 220,
+    "all_deg2_bichrom_pass": 450,
+    "all_deg2_bichrom_tested": 670,
+    "clique_all_deg2_both_pass": 372,
+    "clique_all_deg2_both_tested": 372,
+    "clique_all_deg2_opp_pass": 372,
+    "clique_all_deg2_opp_tested": 372,
+    "clique_all_deg2_same_pass": 372,
+    "clique_all_deg2_same_tested": 372,
+    "cycle_all_deg2_both_pass": 372,
+    "cycle_all_deg2_both_tested": 372,
+    "plain_pass": 670,
+    "plain_tested": 670
+  },
+  "smallest_failures": {
+    "all_deg2_bichrom": {
+      "graph": "k23e",
+      "n": 5,
+      "m": 7,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "detail": {
+        "deg2": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "I_3_all": {
+      "graph": "k23e",
+      "n": 5,
+      "m": 7,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "detail": {
+        "triple": [
+          2,
+          3,
+          4
+        ]
+      }
+    }
+  }
+}

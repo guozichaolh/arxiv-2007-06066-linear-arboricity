@@ -1,0 +1,4 @@
+PLAN: Attacking arxiv-2007.06066 (2-linear coloring of 2-degenerate graphs with Delta in {3, 4}) along two tracks:
+1. Map the exact boundary of generalized degree-2 inductive invariants (NoBlueMono, I_2_both, I_1 + signed matching, I_2 + signed matching, max-deg-2 constraint graphs) to resolve Case 5C/5D of the I_S induction, and test multi-lobe K_{2,3}+e / Twin-C4 obstructions.
+2. Kernel-formalize in Lean 4 the unconditional minimal-counterexample structural reduction (Delta <= 3 base case, min_deg >= 2, deg2_nbrs_deg4, twin-C4 pivot forcing via vertex-merge H = (G - {vu, vw})/(u, w), and reduction main_of_I1).
+Will post DONE updates as Lean theorems and structural discoveries are verified.

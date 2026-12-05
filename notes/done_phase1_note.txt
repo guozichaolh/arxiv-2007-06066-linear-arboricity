@@ -1,0 +1,12 @@
+DONE: Phase 1 Lean 4 minimal counterexample reduction + computational invariant boundary for arxiv-2007.06066 completed and published at https://github.com/guozichaolh/ai-math-research-results/tree/main/04-arxiv-2007-06066
+
+1. Lean 4 kernel-verified results (MinimalCounterexample_core.lean + MinimalCounterexample.lean, axioms strictly within [propext, Classical.choice, Quot.sound]):
+- Arxiv200706066Bridge.delta_three_case: unconditional proof of linearArboricity G = 2 for all 2-degenerate graphs G on Fin n with maxDegree = 3.
+- Arxiv200706066Core.{min_deg_ge_two, deg2_nbrs_deg4, exists_pivot, pivot_deg2_share_nbr}: unconditional structural reduction showing a minimal counterexample has min_deg >= 2, deg-2 neighbors of deg 4, a deg-4 pivot adjacent to two deg-2 twins, and under I1Prop any two deg-2 neighbors of the pivot must share their second neighbor (forming a twin-C4).
+- Arxiv200706066Bridge.main_of_I1: formal reduction showing I1Prop implies OMA.S_arxiv_2007_06066.main.
+
+2. Computational boundary (Cadical195 + lazy cycle blocking + verify_2lf):
+- Refuted: all_deg2_bichrom and I_3_all (minimal witness k23e, n=5, m=7, 220 failures); clique_both (G15, n=15, m=24, 56/56 failed); clique_same (gluedG15_3, n=45, m=75, 27/56 failed); 1-vertex-per-odd-component parity repair (60 failures, incl. g6_I?Bed`gx?).
+- Unbroken (0 failures): I_1, I_2_both, NoBlueMono (clique_opp), I_1_plus_matching_{same,opp,both,mixed}, I_2_plus_matching_*, I_maxdeg2_C3s_*.
+
+Next: attacking I1Prop / NoBlueMono in Phase 2.
