@@ -14,6 +14,7 @@ Formalization in **Lean 4** (v4.33.1) and structural/SAT investigation attacking
 | Minimal counterexample reduction (`main_of_I1`) | **PROVED** | **Lean 4 kernel-verified** (`sorry`-free; axioms only `propext`, `Classical.choice`, `Quot.sound`) |
 | **Maximal 2-degenerate** ($m = 2n-3, n \ge 2, \Delta \in \{3, 4\}$) + `I1` | **PROVED** | **Lean 4 kernel-verified** (`sorry`-free; axioms only `propext`, `Classical.choice`, `Quot.sound`) |
 | **Bipartite 2-degenerate** ($\Delta \in \{3, 4\}$) | **PROVED** | **Lean 4 kernel-verified** (`sorry`-free; axioms only `propext`, `Classical.choice`, `Quot.sound`) |
+| **Zero-bad-component orderings** (any 2-degenerate $\Delta \in \{3,4\}$ graph admitting a peel ordering with `NoBadComp`) | **PROVED** | **Lean 4 kernel-verified** (`sorry`-free; axioms only `propext`, `Classical.choice`, `Quot.sound`) |
 | General non-maximal non-bipartite $\Delta = 4$ case ($m < 2n - 3$) | **OPEN / Active Attack** | Structural reduction to `I1Prop` proved; parity/$V_3$-matching barriers mapped (`2xG_15a`, `C3_001`, `G_23`); single-flip Kempe & two-gap sliding (`0` stuck), `SignNoMono` (`596/596`), and strict upward `L`-cascade (`0/1,195` fail) under formalization |
 
 ---
@@ -48,6 +49,16 @@ Every `.lean` file passes `scripts/lean_check.py` cleanly with zero `sorry`, zer
 - [`lean/BipartiteTwoDegenerate.lean`](lean/BipartiteTwoDegenerate.lean) (`Arxiv200706066Bipartite`):
   - `bipartite_two_degenerate_la_eq_two`: unconditional proof that every finite bipartite $2$-degenerate `SimpleGraph (Fin n)` with `G.maxDegree ∈ ({3, 4} : Finset ℕ)` satisfies `linearArboricity G = 2`.
 
+### 4. Phase 7 — Zero-Bad-Component Theorem (kernel-verified)
+- [`lean/ZeroBadTwoDegenerate_core.lean`](lean/ZeroBadTwoDegenerate_core.lean) (`Arxiv200706066ZeroBadCore`):
+  - Signed Euler-trail machinery: `colorTrail` (alternating colour assignment along a trail; a symmetric edge keeps the colour at both ends, a non-symmetric edge flips it), `sbal_colorTrail`, Hierholzer splicing (`splice_rem_aux`, `exists_euler_cycle`), and an `Option V` virtual vertex joined to every odd-degree vertex so that every component admits an Eulerian circuit.
+  - `exists_signed_balance`: if every connected component of a signed edge list contains a vertex with property `P` or has an even number of symmetric edges (`NoBadCompList P E`), there is a colouring with `|sbal| <= 1` everywhere, and `|sbal| <= 2` at vertices satisfying `P`.
+  - `zero_bad_two_deg_hasTwoLF_V`: for a 2-degenerate graph with $\Delta \le 4$, an injective rank with at most 2 back-neighbours per vertex and `NoBadComp G rank` give `HasTwoLF G`.
+- [`lean/ZeroBadTwoDegenerate.lean`](lean/ZeroBadTwoDegenerate.lean) (`Arxiv200706066ZeroBad`):
+  - `zero_bad_two_degenerate_la_eq_two`: for every `G : SimpleGraph (Fin n)` that is 2-degenerate with `G.maxDegree ∈ ({3, 4} : Finset ℕ)`, if some injective `rank` has at most 2 back-neighbours per vertex and satisfies `NoBadComp G rank`, then `linearArboricity G = 2`.
+  - `NoBadComp G rank`: in the signed multigraph `mkSLList G rank` (a vertex `x` with two back-neighbours `y1, y2` contributes the non-symmetric edge `y1–y2`; a vertex `x` with one back-neighbour `y` contributes the symmetric edge `x–y`), every connected component either contains a vertex of degree `< 4` in `G` or has an even number of symmetric edges.
+  - **The full conjecture remains OPEN.** What is left is the case where no admissible ordering is free of BAD components, i.e. a component whose vertices all have degree 4 and which has an odd number of symmetric edges.
+
 ### Reproducing Lean Checks
 
 ```powershell
@@ -56,7 +67,11 @@ python -I -X utf8 scripts/lean_check.py lean/MaximalTwoDegenerate_cert.lean --ou
 python -I -X utf8 scripts/lean_check.py lean/MaximalTwoDegenerate.lean --out lean/build/MaximalTwoDegenerate.olean --axioms Arxiv200706066Maximal.maximal_two_degenerate_la_eq_two Arxiv200706066Maximal.maximal_two_degenerate_I1
 python -I -X utf8 scripts/lean_check.py lean/BipartiteTwoDegenerate_core.lean --out lean/build/BipartiteTwoDegenerate_core.olean --axioms Arxiv200706066BipCore.exists_balanced_orientation Arxiv200706066BipCore.bipartite_two_deg_hasTwoLF_V
 python -I -X utf8 scripts/lean_check.py lean/BipartiteTwoDegenerate.lean --out lean/build/BipartiteTwoDegenerate.olean --axioms Arxiv200706066Bipartite.bipartite_two_degenerate_la_eq_two
+python -I -X utf8 scripts/lean_check.py lean/ZeroBadTwoDegenerate_core.lean --out lean/build/ZeroBadTwoDegenerate_core.olean --axioms Arxiv200706066ZeroBadCore.exists_signed_balance Arxiv200706066ZeroBadCore.zero_bad_two_deg_hasTwoLF_V
+python -I -X utf8 scripts/lean_check.py lean/ZeroBadTwoDegenerate.lean --out lean/build/ZeroBadTwoDegenerate.olean --axioms Arxiv200706066ZeroBad.zero_bad_two_degenerate_la_eq_two
 ```
+
+The two Phase 7 checks exited with code 0; the axiom audit reported `[propext, Classical.choice, Quot.sound]` for `exists_signed_balance`, `zero_bad_two_deg_hasTwoLF_V` and `zero_bad_two_degenerate_la_eq_two`.
 
 *(Note: build artifacts depend on the OMA Lean/Mathlib environment configured in `scripts/lean_check.py`.)*
 
