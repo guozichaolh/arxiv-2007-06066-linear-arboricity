@@ -1,0 +1,149 @@
+{
+  "seed": 202607066,
+  "runtime_sec": 2.025,
+  "phase_timings_sec": {
+    "generate_cases": 0.158,
+    "part7a_7b": 1.532,
+    "part7c": 0.335
+  },
+  "part7a_Eplus_cascade": {
+    "benchmarks_13x15": {
+      "suite": "benchmarks_13x15",
+      "total_runs": 195,
+      "hist": {
+        "NO_BAD": 138,
+        "FIRST_OK": 51,
+        "OTHER_OK": 6,
+        "FAIL": 0
+      },
+      "fail_count": 0,
+      "no_bad_sat_fails": 0,
+      "max_mono_pins": 3,
+      "tot_bad": 57,
+      "fail_witnesses": []
+    },
+    "k23e_maximal_500": {
+      "suite": "k23e_maximal_500",
+      "total_runs": 500,
+      "hist": {
+        "NO_BAD": 61,
+        "FIRST_OK": 268,
+        "OTHER_OK": 171,
+        "FAIL": 0
+      },
+      "fail_count": 0,
+      "no_bad_sat_fails": 0,
+      "max_mono_pins": 8,
+      "tot_bad": 439,
+      "fail_witnesses": []
+    },
+    "nonmax_500": {
+      "suite": "nonmax_500",
+      "total_runs": 500,
+      "hist": {
+        "NO_BAD": 247,
+        "FIRST_OK": 224,
+        "OTHER_OK": 29,
+        "FAIL": 0
+      },
+      "fail_count": 0,
+      "no_bad_sat_fails": 0,
+      "max_mono_pins": 5,
+      "tot_bad": 268,
+      "fail_witnesses": []
+    },
+    "glued_blocks_100": {
+      "suite": "glued_blocks_100",
+      "total_runs": 100,
+      "hist": {
+        "NO_BAD": 0,
+        "FIRST_OK": 69,
+        "OTHER_OK": 31,
+        "FAIL": 0
+      },
+      "fail_count": 0,
+      "no_bad_sat_fails": 0,
+      "max_mono_pins": 7,
+      "tot_bad": 215,
+      "fail_witnesses": []
+    },
+    "random_500": {
+      "suite": "random_500",
+      "total_runs": 500,
+      "hist": {
+        "NO_BAD": 190,
+        "FIRST_OK": 237,
+        "OTHER_OK": 73,
+        "FAIL": 0
+      },
+      "fail_count": 0,
+      "no_bad_sat_fails": 0,
+      "max_mono_pins": 8,
+      "tot_bad": 310,
+      "fail_witnesses": []
+    }
+  },
+  "part7b_zero_sat_constructive": {
+    "benchmarks_13x15": {
+      "suite": "benchmarks_13x15",
+      "runs_NO_BAD": 138,
+      "ok": 138,
+      "fail": 0,
+      "max_abs_sbal_at_deg4_vertices": 0,
+      "fail_witnesses": []
+    },
+    "k23e_maximal_500": {
+      "suite": "k23e_maximal_500",
+      "runs_NO_BAD": 61,
+      "ok": 61,
+      "fail": 0,
+      "max_abs_sbal_at_deg4_vertices": 0,
+      "fail_witnesses": []
+    },
+    "nonmax_500": {
+      "suite": "nonmax_500",
+      "runs_NO_BAD": 247,
+      "ok": 247,
+      "fail": 0,
+      "max_abs_sbal_at_deg4_vertices": 0,
+      "fail_witnesses": []
+    },
+    "glued_blocks_100": {
+      "suite": "glued_blocks_100",
+      "runs_NO_BAD": 0,
+      "ok": 0,
+      "fail": 0,
+      "max_abs_sbal_at_deg4_vertices": 0,
+      "fail_witnesses": []
+    },
+    "random_500": {
+      "suite": "random_500",
+      "runs_NO_BAD": 190,
+      "ok": 190,
+      "fail": 0,
+      "max_abs_sbal_at_deg4_vertices": 0,
+      "fail_witnesses": []
+    }
+  },
+  "part7c_source_bad_audit": {
+    "graphs": 300,
+    "bad_components": 253,
+    "min_Eplus_size": 3,
+    "hist_Eplus_size": {
+      "3": 234,
+      "4": 11,
+      "5": 7,
+      "6": 1
+    },
+    "count_Eplus_ge3": 253,
+    "min_locally_sat_x": 0,
+    "hist_locally_sat_x": {
+      "0": 26,
+      "1": 66,
+      "2": 79,
+      "3": 81,
+      "4": 1
+    },
+    "locally_sat_x_definition": "for BAD component K and x in E^+(K): pin x mono, update parities, run the first-choice E^+ cascade on any remaining BAD components, then SAT-check; counted if SAT"
+  }
+}
