@@ -1,0 +1,150 @@
+{
+  "runtime_sec": 1.178,
+  "phase_timings_sec": {
+    "part5a_is_case5c": 0.56,
+    "part5b_two_gap_sliding": 0.241,
+    "part5c_signnomono_sparse23": 0.377
+  },
+  "part5a_is_case5c": {
+    "sanity_4xC3_3stars_unsat_both_solvers": true,
+    "graphs_total": 155,
+    "invariants": {
+      "I_Case5C_single_P3_signed": {
+        "tested_graphs": 155,
+        "configs_checked": 1200,
+        "passed": 155,
+        "failed": 0,
+        "witnesses": []
+      },
+      "I_Case5C_single_P3_both": {
+        "tested_graphs": 155,
+        "configs_checked": 1200,
+        "passed": 155,
+        "failed": 0,
+        "witnesses": []
+      },
+      "I_disjoint_P3_signed": {
+        "tested_graphs": 155,
+        "configs_checked": 900,
+        "passed": 155,
+        "failed": 0,
+        "witnesses": []
+      },
+      "I_disjoint_C3_same": {
+        "tested_graphs": 155,
+        "configs_checked": 850,
+        "passed": 155,
+        "failed": 0,
+        "witnesses": []
+      },
+      "I_disjoint_C3_both": {
+        "tested_graphs": 155,
+        "configs_checked": 850,
+        "passed": 155,
+        "failed": 0,
+        "witnesses": []
+      }
+    }
+  },
+  "part5b_two_gap_sliding": {
+    "closed_witnesses": [
+      {
+        "name": "rnd_11_sample_22",
+        "solved": true,
+        "slides": 1,
+        "reason": "collision",
+        "vis_states": 9
+      },
+      {
+        "name": "rnd_37_sample_8",
+        "solved": true,
+        "slides": 1,
+        "reason": "collision",
+        "vis_states": 9
+      }
+    ],
+    "tight16_alldeg4": {
+      "tested": 20,
+      "solved": 20,
+      "stuck": 0,
+      "max_slides": 6,
+      "reasons": {
+        "collision": 20
+      }
+    },
+    "K5_TwinC4": {
+      "tested": 8,
+      "solved": 8,
+      "stuck": 0,
+      "max_slides": 2,
+      "reasons": {
+        "dual_close": 3,
+        "closure": 5
+      }
+    },
+    "PG23_m3_girth6": {
+      "tested": 15,
+      "solved": 15,
+      "stuck": 0,
+      "max_slides": 5,
+      "reasons": {
+        "dual_close": 9,
+        "collision": 6
+      }
+    },
+    "grid_5x5": {
+      "tested": 10,
+      "solved": 10,
+      "stuck": 0,
+      "max_slides": 3,
+      "reasons": {
+        "collision": 6,
+        "dual_close": 4
+      }
+    }
+  },
+  "part5c_signnomono_and_sparse23": {
+    "gstar_D10_closures": {
+      "tested": 19,
+      "passed": 19,
+      "failed": 0,
+      "witnesses": []
+    },
+    "sign_no_mono_suite": {
+      "graphs": 105,
+      "sigma_checks": 596,
+      "passed": 105,
+      "failed": 0,
+      "witnesses": []
+    },
+    "sparse23_nontraceable_multi": {
+      "4xPet_chain_40v": {
+        "n": 40,
+        "m": 77,
+        "degs_min_max": [
+          3,
+          4
+        ],
+        "la2": true
+      },
+      "Star_4xK33_24v": {
+        "n": 24,
+        "m": 45,
+        "degs_min_max": [
+          3,
+          4
+        ],
+        "la2": true
+      },
+      "NonTraceable_3PetLeaf_28v": {
+        "n": 28,
+        "m": 45,
+        "degs_min_max": [
+          3,
+          4
+        ],
+        "la2": true
+      }
+    }
+  }
+}
