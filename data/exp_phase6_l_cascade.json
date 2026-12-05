@@ -1,0 +1,139 @@
+{
+  "runtime_sec": 0.978,
+  "phase_timings_sec": {
+    "part6a_bipartite": 0.004,
+    "part6b_6c_cascade": 0.973,
+    "part6d_twinc4_clash": 0.001
+  },
+  "part6a_bipartite": {
+    "tested": 50,
+    "bad_comps_zero": 50,
+    "constructive_2lf_ok": 50,
+    "zero_mono_back_ok": 50
+  },
+  "part6b_strict_upward_cascade": {
+    "benchmarks_13x15": {
+      "suite": "benchmarks_13x15",
+      "total_runs": 195,
+      "hist": {
+        "NO_BAD": 133,
+        "FIRST_OK": 57,
+        "OTHER_OK": 5,
+        "FAIL": 0
+      },
+      "fail_count": 0,
+      "no_bad_sat_fails": 0,
+      "max_mono_pins": 2
+    },
+    "random_500": {
+      "suite": "random_500",
+      "total_runs": 500,
+      "hist": {
+        "NO_BAD": 194,
+        "FIRST_OK": 251,
+        "OTHER_OK": 55,
+        "FAIL": 0
+      },
+      "fail_count": 0,
+      "no_bad_sat_fails": 0,
+      "max_mono_pins": 9
+    },
+    "twinc4_heavy_300": {
+      "suite": "twinc4_heavy_300",
+      "total_runs": 300,
+      "hist": {
+        "NO_BAD": 106,
+        "FIRST_OK": 191,
+        "OTHER_OK": 3,
+        "FAIL": 0
+      },
+      "fail_count": 0,
+      "no_bad_sat_fails": 0,
+      "max_mono_pins": 9
+    },
+    "trap8v_ext_200": {
+      "suite": "trap8v_ext_200",
+      "total_runs": 200,
+      "hist": {
+        "NO_BAD": 107,
+        "FIRST_OK": 79,
+        "OTHER_OK": 14,
+        "FAIL": 0
+      },
+      "fail_count": 0,
+      "no_bad_sat_fails": 0,
+      "max_mono_pins": 5
+    }
+  },
+  "part6c_greedy_no_backtrack": {
+    "benchmarks_13x15": {
+      "total": 195,
+      "ok": 190,
+      "fail": 5,
+      "max_pinned_in_comp": 1,
+      "graphs_with_pin_ge_2": 0
+    },
+    "random_500": {
+      "total": 500,
+      "ok": 454,
+      "fail": 46,
+      "max_pinned_in_comp": 1,
+      "graphs_with_pin_ge_2": 0
+    }
+  },
+  "part6d_twinc4_clash_witness": {
+    "n": 12,
+    "m": 18,
+    "degrees": [
+      4,
+      4,
+      4,
+      2,
+      2,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      2
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "bad_components": [
+      [
+        0,
+        1
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "pin_v1_v2": [
+      2,
+      7
+    ],
+    "same_mono0_unsat": {
+      "cadical195": false,
+      "glucose42": false
+    },
+    "rb_swap_K2_sat": {
+      "cadical195": true,
+      "glucose42": true
+    },
+    "resolved_2lf_verified": true
+  }
+}
