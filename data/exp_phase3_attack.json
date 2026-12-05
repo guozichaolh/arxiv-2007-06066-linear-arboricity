@@ -1,0 +1,409 @@
+{
+  "total_runtime_sec": 0.484,
+  "part1_gates_and_gstar": {
+    "Gstar": {
+      "Gstar_D10": {
+        "n": 20,
+        "m": 27,
+        "max_deg": 4,
+        "is_2_degenerate": true,
+        "deg2_count": 12,
+        "sigmas": {
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "14": 1,
+          "15": 0,
+          "16": 1,
+          "17": 0,
+          "18": 1,
+          "19": 0
+        },
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            13,
+            19
+          ]
+        ],
+        "SignNoMono_sat": true,
+        "slot_outcomes": {
+          "RR": true,
+          "RB": true,
+          "BR": false,
+          "BB": true
+        }
+      },
+      "Gstar_D01": {
+        "n": 20,
+        "m": 27,
+        "max_deg": 4,
+        "is_2_degenerate": true,
+        "deg2_count": 12,
+        "sigmas": {
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "14": 0,
+          "15": 1,
+          "16": 0,
+          "17": 1,
+          "18": 0,
+          "19": 1
+        },
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            13,
+            19
+          ]
+        ],
+        "SignNoMono_sat": true,
+        "slot_outcomes": {
+          "RR": true,
+          "RB": true,
+          "BR": true,
+          "BB": true
+        }
+      }
+    },
+    "wired_networks_tested": 164,
+    "invariants": {
+      "DiffSlot_plus_SignNoMono": {
+        "nonvac": 164,
+        "passed": 164,
+        "failed": 0,
+        "witnesses": []
+      },
+      "OrderedSlot_plus_NoBlueMono": {
+        "nonvac": 46,
+        "passed": 46,
+        "failed": 0,
+        "witnesses": []
+      },
+      "SameSlot_NoPath_plus_SignNoMono": {
+        "nonvac": 104,
+        "passed": 104,
+        "failed": 0,
+        "witnesses": []
+      },
+      "Prescribe3Slots_plain": {
+        "nonvac": 69,
+        "passed": 69,
+        "failed": 0,
+        "witnesses": []
+      },
+      "Prescribe3Slots_plus_NoBlueMono": {
+        "nonvac": 32,
+        "passed": 32,
+        "failed": 0,
+        "witnesses": []
+      }
+    }
+  },
+  "part2_is_boundary": {
+    "graphs_tested": 102,
+    "invariants": {
+      "DiffSlot_one_pair_plus_IS": {
+        "nonvac": 79,
+        "passed": 79,
+        "failed": 0,
+        "first_ce": null
+      },
+      "DiffSlot_matching_T_plus_IS": {
+        "nonvac": 79,
+        "passed": 79,
+        "failed": 0,
+        "first_ce": null
+      },
+      "DiffSlot_matching_T_only": {
+        "nonvac": 79,
+        "passed": 79,
+        "failed": 0,
+        "first_ce": null
+      },
+      "I_disjoint_P3": {
+        "nonvac": 66,
+        "passed": 66,
+        "failed": 0,
+        "first_ce": null
+      },
+      "I_Case5C_triple": {
+        "nonvac": 66,
+        "passed": 66,
+        "failed": 0,
+        "first_ce": null
+      },
+      "I_disjoint_C3": {
+        "nonvac": 66,
+        "passed": 66,
+        "failed": 0,
+        "first_ce": null
+      },
+      "I_disjoint_K4": {
+        "nonvac": 33,
+        "passed": 33,
+        "failed": 0,
+        "first_ce": null
+      },
+      "I_maxdeg2_P4": {
+        "nonvac": 33,
+        "passed": 33,
+        "failed": 0,
+        "first_ce": null
+      },
+      "I_maxdeg2_C4": {
+        "nonvac": 33,
+        "passed": 33,
+        "failed": 0,
+        "first_ce": null
+      },
+      "I_S_plus_NoBlueMono": {
+        "nonvac": 102,
+        "passed": 102,
+        "failed": 0,
+        "first_ce": null
+      }
+    }
+  },
+  "part3_g8_obstruction": {
+    "n": 8,
+    "m": 12,
+    "maximal_edge_bound": 13,
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      2,
+      2
+    ],
+    "is_2_degenerate": true,
+    "peel_order": [
+      4,
+      5,
+      6,
+      7,
+      2,
+      3,
+      0,
+      1
+    ],
+    "addable_2deg_subquartic_nonedges": [],
+    "plain_2lf_sat": true
+  }
+}
