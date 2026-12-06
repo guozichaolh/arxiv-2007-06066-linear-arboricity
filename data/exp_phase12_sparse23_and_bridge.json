@@ -1,0 +1,442 @@
+{
+  "seed": 202612066,
+  "elapsed_s": 61.977,
+  "Part12A": {
+    "H123": {
+      "n_G82": 82,
+      "m_G82": 123,
+      "G82_is_3_vertex_connected": true,
+      "G82_has_dom_trail_cadical": false,
+      "G82_has_dom_trail_cadical_info": {
+        "status": "UNSAT",
+        "iters": 1185,
+        "time_s": 0.181
+      },
+      "G82_has_dom_trail_glucose": false,
+      "G82_has_dom_trail_glucose_info": {
+        "status": "UNSAT",
+        "iters": 1062,
+        "time_s": 0.25
+      },
+      "Q123_has_ham_path_cadical": null,
+      "Q123_has_ham_path_cadical_info": {
+        "status": "TIMEOUT",
+        "iters": 62305,
+        "time_s": 15.0
+      },
+      "Q123_has_ham_path_glucose": null,
+      "Q123_has_ham_path_glucose_info": {
+        "status": "TIMEOUT",
+        "iters": 27891,
+        "time_s": 15.0
+      },
+      "n_H123": 123,
+      "m_H123": 243,
+      "H123_is_23_sparse": true,
+      "H123_is_2_degenerate": false,
+      "H123_min_deg": 3,
+      "H123_max_deg": 4,
+      "H123_direct_2lf": "cap_hit(iters=80,time=0.02s)"
+    },
+    "smallest_non_traceable": {
+      "gn": 82,
+      "L_n": 123,
+      "desc": "all_9_trunc_G82"
+    },
+    "minimization_trials": [
+      {
+        "name": "P10_tri",
+        "gn": 30,
+        "L_n": 45,
+        "is_3conn": true,
+        "traceable_L": true,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size0_none",
+        "trunc_size": 0,
+        "gn": 28,
+        "L_n": 42,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size3_ports",
+        "trunc_size": 3,
+        "gn": 46,
+        "L_n": 69,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size3_internal_sym",
+        "trunc_size": 3,
+        "gn": 46,
+        "L_n": 69,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size4_467_0",
+        "trunc_size": 4,
+        "gn": 52,
+        "L_n": 78,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size5_internal_sub",
+        "trunc_size": 5,
+        "gn": 58,
+        "L_n": 87,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size6_internal_all",
+        "trunc_size": 6,
+        "gn": 64,
+        "L_n": 96,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size6_ports_plus_3",
+        "trunc_size": 6,
+        "gn": 64,
+        "L_n": 96,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size7_drop_2",
+        "trunc_size": 7,
+        "gn": 70,
+        "L_n": 105,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size7_drop_2_ports_keep_internal",
+        "trunc_size": 7,
+        "gn": 70,
+        "L_n": 105,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size8_drop_0",
+        "trunc_size": 8,
+        "gn": 76,
+        "L_n": 114,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "size8_drop_4",
+        "trunc_size": 8,
+        "gn": 76,
+        "L_n": 114,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz1_0",
+        "trunc_size": 1,
+        "gn": 34,
+        "L_n": 51,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz1_1",
+        "trunc_size": 1,
+        "gn": 34,
+        "L_n": 51,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz2_0",
+        "trunc_size": 2,
+        "gn": 40,
+        "L_n": 60,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz2_1",
+        "trunc_size": 2,
+        "gn": 40,
+        "L_n": 60,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz3_0",
+        "trunc_size": 3,
+        "gn": 46,
+        "L_n": 69,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz3_1",
+        "trunc_size": 3,
+        "gn": 46,
+        "L_n": 69,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz4_0",
+        "trunc_size": 4,
+        "gn": 52,
+        "L_n": 78,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz4_1",
+        "trunc_size": 4,
+        "gn": 52,
+        "L_n": 78,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz5_0",
+        "trunc_size": 5,
+        "gn": 58,
+        "L_n": 87,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz5_1",
+        "trunc_size": 5,
+        "gn": 58,
+        "L_n": 87,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz6_0",
+        "trunc_size": 6,
+        "gn": 64,
+        "L_n": 96,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz6_1",
+        "trunc_size": 6,
+        "gn": 64,
+        "L_n": 96,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz7_1",
+        "trunc_size": 7,
+        "gn": 70,
+        "L_n": 105,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz8_0",
+        "trunc_size": 8,
+        "gn": 76,
+        "L_n": 114,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      },
+      {
+        "name": "rand_sz8_1",
+        "trunc_size": 8,
+        "gn": 76,
+        "L_n": 114,
+        "traceable_L": true,
+        "is_3conn": null,
+        "h_s23_ok": null
+      }
+    ],
+    "H204": {
+      "n": 204,
+      "m": 404,
+      "expected_2n_sub_4": 404,
+      "is_3conn_G136": true,
+      "Q204_has_2_path_cover_cadical": null,
+      "Q204_has_2_path_cover_cadical_info": {
+        "status": "TIMEOUT",
+        "iters": 36927,
+        "time_s": 15.0
+      },
+      "Q204_has_2_path_cover_glucose": null,
+      "Q204_has_2_path_cover_glucose_info": {
+        "status": "TIMEOUT",
+        "iters": 12888,
+        "time_s": 15.0
+      },
+      "H204_is_23_sparse": true,
+      "H204_is_2_degenerate": false,
+      "H204_min_deg": 3,
+      "H204_max_deg": 4
+    },
+    "small_laman": {
+      "graphs_tested": 14,
+      "la2_sat": 14,
+      "la2_unsat": 0,
+      "deg2_mono_unsat": []
+    }
+  },
+  "Part12B": {
+    "graphs_tested": 142,
+    "sat": 142,
+    "unsat": 0,
+    "tight_2n_sub_3": {
+      "tested": 19,
+      "sat": 19,
+      "non_traceable": 0
+    },
+    "tri_with_deg2_z": {
+      "tested": 19,
+      "sat": 19
+    },
+    "m_le_2n_sub_4": {
+      "tested": 123,
+      "sat": 123
+    },
+    "unsat_witnesses": []
+  },
+  "Part12C": {
+    "graphs_tested": 120,
+    "invariants": {
+      "opp_sat_deg3_nonadj": {
+        "q": 196,
+        "sat": 196,
+        "unsat": 0,
+        "wits": []
+      },
+      "opp_sat_deg3_adj": {
+        "q": 82,
+        "sat": 82,
+        "unsat": 0,
+        "wits": []
+      },
+      "deg3_edge_singleton": {
+        "q": 300,
+        "sat": 300,
+        "unsat": 0,
+        "wits": []
+      },
+      "two_deg2_both_mono_adj": {
+        "q": 6,
+        "sat": 6,
+        "unsat": 0,
+        "wits": []
+      },
+      "two_deg2_both_mono_nonadj": {
+        "q": 210,
+        "sat": 124,
+        "unsat": 86,
+        "wits": [
+          {
+            "name": "G?rfeg",
+            "n": 8,
+            "m": 13,
+            "pair": [
+              2,
+              3
+            ],
+            "glucose_sat": false
+          },
+          {
+            "name": "G?rfeg",
+            "n": 8,
+            "m": 13,
+            "pair": [
+              3,
+              4
+            ],
+            "glucose_sat": false
+          },
+          {
+            "name": "G?rfeg",
+            "n": 8,
+            "m": 13,
+            "pair": [
+              2,
+              4
+            ],
+            "glucose_sat": false
+          },
+          {
+            "name": "hkvst_8v",
+            "n": 8,
+            "m": 13,
+            "pair": [
+              6,
+              7
+            ],
+            "glucose_sat": false
+          },
+          {
+            "name": "hkvst_8v",
+            "n": 8,
+            "m": 13,
+            "pair": [
+              4,
+              6
+            ],
+            "glucose_sat": false
+          }
+        ]
+      },
+      "rev_henneberg2_lift": {
+        "q": 296,
+        "sat": 296,
+        "unsat": 0,
+        "wits": []
+      }
+    }
+  },
+  "Part12D": {
+    "H123": {
+      "n": 123,
+      "m": 243,
+      "status": "STUCK",
+      "init_phi": 70,
+      "phi_rem": 20,
+      "open_steps": 3,
+      "cyc_steps": 22,
+      "time_s": 0.222
+    }
+  }
+}
