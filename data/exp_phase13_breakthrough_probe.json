@@ -1,0 +1,471 @@
+{
+  "seed": 202613066,
+  "runtime_sec": 3.627,
+  "timings_sec": {
+    "pool": 0.015,
+    "part13a": 0.35,
+    "part13b": 0.466,
+    "part13c": 1.988,
+    "part13d": 0.808
+  },
+  "part13a": {
+    "d2_eq_1_boundary": {
+      "graphs_tested": 170,
+      "sa_added": 35,
+      "sat": 170,
+      "unsat": 0,
+      "tight_2n_sub_3": {
+        "tested": 9,
+        "sat": 9,
+        "non_traceable": 0
+      },
+      "m_le_2n_sub_4": {
+        "tested": 161,
+        "sat": 161
+      },
+      "unsat_witnesses": []
+    },
+    "nonmax_v3_slots": {
+      "graphs_tested": 55,
+      "stats": {
+        "DiffSlot": {
+          "q": 149,
+          "sat": 149,
+          "unsat": 0,
+          "wits": []
+        },
+        "SameSlot": {
+          "q": 149,
+          "sat": 149,
+          "unsat": 0,
+          "wits": []
+        },
+        "SameSlot_NoPath": {
+          "q": 131,
+          "sat": 131,
+          "unsat": 0,
+          "wits": []
+        },
+        "Prescribe3Slots": {
+          "q": 188,
+          "sat": 188,
+          "unsat": 0,
+          "wits": []
+        }
+      }
+    }
+  },
+  "part13b": {
+    "nets_tested": 120,
+    "invariants": {
+      "NoBlueMono": {
+        "q": 120,
+        "sat": 120,
+        "unsat": 0,
+        "wits": []
+      },
+      "SignNoMono": {
+        "q": 395,
+        "sat": 395,
+        "unsat": 0,
+        "wits": []
+      },
+      "DiffSlot_plus_SignNoMono": {
+        "q": 107,
+        "sat": 107,
+        "unsat": 0,
+        "wits": []
+      }
+    },
+    "n4_vertex_splitting": {
+      "fixed_pairing": {
+        "q": 354,
+        "sat": 354,
+        "unsat": 0
+      },
+      "exists_among_3_pairings": {
+        "q": 118,
+        "sat": 118,
+        "unsat": 0,
+        "wits": []
+      }
+    }
+  },
+  "part13c": {
+    "total_mesh_runs": 16,
+    "zero_sat_pin_forest": {
+      "cleared_c0_zero": 10,
+      "remaining_pos": 6
+    },
+    "kempe_on_c0_pos": {
+      "ok": 15,
+      "stuck": 0,
+      "max_steps": 12,
+      "max_path_len": 5
+    },
+    "typeA_on_c0_pos": {
+      "ok": 15,
+      "stuck": 0,
+      "max_slides": 3
+    },
+    "conjecture_p8_plus_n_le_45": {
+      "sat_ok": 2,
+      "all_unsat": 0,
+      "capped": 0
+    },
+    "runs": [
+      {
+        "name": "mesh_2x2_found0_canon",
+        "n": 48,
+        "m": 84,
+        "cells": 4,
+        "n_bad_init": 4,
+        "M_first": 7,
+        "c0_first": 1,
+        "M_smart": 4,
+        "c0_smart": 4,
+        "zero_sat_best_c0": 0,
+        "kempe": "OK(4)",
+        "typeA": "OK(4)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_2x2_found0_rand",
+        "n": 48,
+        "m": 84,
+        "cells": 4,
+        "n_bad_init": 4,
+        "M_first": 10,
+        "c0_first": 3,
+        "M_smart": 6,
+        "c0_smart": 2,
+        "zero_sat_best_c0": 1,
+        "kempe": "OK(2)",
+        "typeA": "OK(2)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_2x2_mixed_canon",
+        "n": 41,
+        "m": 70,
+        "cells": 4,
+        "n_bad_init": 4,
+        "M_first": 7,
+        "c0_first": 0,
+        "M_smart": 6,
+        "c0_smart": 1,
+        "zero_sat_best_c0": 0,
+        "kempe": "OK(1)",
+        "typeA": "OK(1)",
+        "p8_plus_sat": "SAT_OK"
+      },
+      {
+        "name": "mesh_2x2_mixed_rand",
+        "n": 41,
+        "m": 70,
+        "cells": 4,
+        "n_bad_init": 4,
+        "M_first": 6,
+        "c0_first": 1,
+        "M_smart": 5,
+        "c0_smart": 0,
+        "zero_sat_best_c0": 0,
+        "kempe": "OK(1)",
+        "typeA": "OK(1)",
+        "p8_plus_sat": "SAT_OK"
+      },
+      {
+        "name": "mesh_2x3_found0_canon",
+        "n": 73,
+        "m": 128,
+        "cells": 6,
+        "n_bad_init": 6,
+        "M_first": 11,
+        "c0_first": 1,
+        "M_smart": 6,
+        "c0_smart": 6,
+        "zero_sat_best_c0": 0,
+        "kempe": "OK(6)",
+        "typeA": "OK(6)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_2x3_found0_rand",
+        "n": 73,
+        "m": 128,
+        "cells": 6,
+        "n_bad_init": 6,
+        "M_first": 17,
+        "c0_first": 5,
+        "M_smart": 11,
+        "c0_smart": 3,
+        "zero_sat_best_c0": 1,
+        "kempe": "OK(3)",
+        "typeA": "OK(3)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_2x3_ibed_canon",
+        "n": 61,
+        "m": 104,
+        "cells": 6,
+        "n_bad_init": 6,
+        "M_first": 12,
+        "c0_first": 0,
+        "M_smart": 12,
+        "c0_smart": 0,
+        "zero_sat_best_c0": 0,
+        "kempe": "INIT_ZERO",
+        "typeA": "INIT_ZERO",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_2x3_ibed_rand",
+        "n": 61,
+        "m": 104,
+        "cells": 6,
+        "n_bad_init": 6,
+        "M_first": 6,
+        "c0_first": 4,
+        "M_smart": 6,
+        "c0_smart": 0,
+        "zero_sat_best_c0": 0,
+        "kempe": "OK(4)",
+        "typeA": "OK(4)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_3x3_grfeg_canon",
+        "n": 84,
+        "m": 141,
+        "cells": 9,
+        "n_bad_init": 9,
+        "M_first": 9,
+        "c0_first": 4,
+        "M_smart": 9,
+        "c0_smart": 4,
+        "zero_sat_best_c0": 0,
+        "kempe": "OK(4)",
+        "typeA": "OK(4)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_3x3_grfeg_rand",
+        "n": 84,
+        "m": 141,
+        "cells": 9,
+        "n_bad_init": 9,
+        "M_first": 9,
+        "c0_first": 5,
+        "M_smart": 9,
+        "c0_smart": 2,
+        "zero_sat_best_c0": 0,
+        "kempe": "OK(2)",
+        "typeA": "OK(2)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_3x3_mixed_canon",
+        "n": 103,
+        "m": 179,
+        "cells": 9,
+        "n_bad_init": 9,
+        "M_first": 15,
+        "c0_first": 3,
+        "M_smart": 11,
+        "c0_smart": 3,
+        "zero_sat_best_c0": 1,
+        "kempe": "OK(3)",
+        "typeA": "OK(3)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_3x3_mixed_rand",
+        "n": 103,
+        "m": 179,
+        "cells": 9,
+        "n_bad_init": 9,
+        "M_first": 16,
+        "c0_first": 4,
+        "M_smart": 12,
+        "c0_smart": 2,
+        "zero_sat_best_c0": 0,
+        "kempe": "OK(2)",
+        "typeA": "OK(2)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_3x4_found0_canon",
+        "n": 149,
+        "m": 262,
+        "cells": 12,
+        "n_bad_init": 12,
+        "M_first": 21,
+        "c0_first": 3,
+        "M_smart": 12,
+        "c0_smart": 12,
+        "zero_sat_best_c0": 0,
+        "kempe": "OK(12)",
+        "typeA": "OK(12)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_3x4_found0_rand",
+        "n": 149,
+        "m": 262,
+        "cells": 12,
+        "n_bad_init": 12,
+        "M_first": 34,
+        "c0_first": 11,
+        "M_smart": 22,
+        "c0_smart": 4,
+        "zero_sat_best_c0": 3,
+        "kempe": "OK(4)",
+        "typeA": "OK(4)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_3x4_grfeg_canon",
+        "n": 113,
+        "m": 190,
+        "cells": 12,
+        "n_bad_init": 12,
+        "M_first": 12,
+        "c0_first": 3,
+        "M_smart": 12,
+        "c0_smart": 4,
+        "zero_sat_best_c0": 1,
+        "kempe": "OK(4)",
+        "typeA": "OK(4)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      },
+      {
+        "name": "mesh_3x4_grfeg_rand",
+        "n": 113,
+        "m": 190,
+        "cells": 12,
+        "n_bad_init": 12,
+        "M_first": 12,
+        "c0_first": 5,
+        "M_smart": 12,
+        "c0_smart": 4,
+        "zero_sat_best_c0": 2,
+        "kempe": "OK(4)",
+        "typeA": "OK(4)",
+        "p8_plus_sat": "SKIPPED_LARGE"
+      }
+    ]
+  },
+  "part13d": {
+    "adjacent_twinc4_pp": {
+      "total_states": 160,
+      "good_extendable": 158,
+      "surviving_bad": 2,
+      "sample_bad_states": [
+        {
+          "degs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "m0": [],
+          "m1": []
+        },
+        {
+          "degs": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "m0": [],
+          "m1": []
+        }
+      ],
+      "gadgets_pw_only_le2": {
+        "num_gadgets": 564,
+        "best_cov": 0,
+        "best_gadget": null,
+        "full_dominators": [],
+        "pair_killer": null
+      },
+      "gadgets_pw_pp_le2": {
+        "num_gadgets": 969,
+        "best_cov": 0,
+        "best_gadget": null,
+        "full_dominators": [],
+        "pair_killer": null
+      },
+      "gadgets_pw_only_le3": {
+        "num_gadgets": 1001,
+        "best_cov": 0,
+        "best_gadget": null,
+        "full_dominators": [],
+        "pair_killer": null
+      }
+    },
+    "cut_vertex_2_plus_2": {
+      "combination_matrix": {
+        "mono+mono": true,
+        "mono+bichrom": false,
+        "bichrom+mono": false,
+        "bichrom+bichrom": true
+      },
+      "note": "Cut-vertex conflict impossible if I_1 holds on deg-2 vertices (never forces strictly-mono AND strictly-bichrom sides)."
+    },
+    "two_twinc4_shared_outer_x": {
+      "total_states": 1080,
+      "surviving_bad": 94,
+      "gadgets_le1_count": 63,
+      "best_cov": 2,
+      "best_gadget": {
+        "extra_v": 1,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "killed": 2
+      },
+      "full_dominators": []
+    }
+  }
+}
