@@ -1,0 +1,779 @@
+{
+  "seed": 202617066,
+  "total_runtime_sec": 3.923,
+  "part17a": {
+    "runtime_sec": 1.095,
+    "suites": [
+      {
+        "suite": "native_even24_80",
+        "graphs": 80,
+        "sign_no_mono": {
+          "queries": 560,
+          "sat": 560,
+          "unsat_dual": 0,
+          "all0_sat": 80,
+          "all1_sat": 80,
+          "rand_sat": 400
+        },
+        "sign_plus_not_both_mono": {
+          "queries": 240,
+          "sat": 240,
+          "unsat_dual": 0
+        },
+        "sign_plus_bichrom1": {
+          "queries": 240,
+          "sat": 240,
+          "unsat_dual": 0
+        },
+        "sign_plus_bichrom2": {
+          "queries": 240,
+          "sat": 240,
+          "unsat_dual": 0
+        }
+      },
+      {
+        "suite": "lifted_benchmarks_13",
+        "graphs": 13,
+        "sign_no_mono": {
+          "queries": 91,
+          "sat": 91,
+          "unsat_dual": 0,
+          "all0_sat": 13,
+          "all1_sat": 13,
+          "rand_sat": 65
+        },
+        "sign_plus_not_both_mono": {
+          "queries": 39,
+          "sat": 39,
+          "unsat_dual": 0
+        },
+        "sign_plus_bichrom1": {
+          "queries": 39,
+          "sat": 39,
+          "unsat_dual": 0
+        },
+        "sign_plus_bichrom2": {
+          "queries": 39,
+          "sat": 39,
+          "unsat_dual": 0
+        }
+      },
+      {
+        "suite": "lifted_high_girth_40",
+        "graphs": 40,
+        "sign_no_mono": {
+          "queries": 280,
+          "sat": 280,
+          "unsat_dual": 0,
+          "all0_sat": 40,
+          "all1_sat": 40,
+          "rand_sat": 200
+        },
+        "sign_plus_not_both_mono": {
+          "queries": 120,
+          "sat": 120,
+          "unsat_dual": 0
+        },
+        "sign_plus_bichrom1": {
+          "queries": 120,
+          "sat": 120,
+          "unsat_dual": 0
+        },
+        "sign_plus_bichrom2": {
+          "queries": 120,
+          "sat": 120,
+          "unsat_dual": 0
+        }
+      },
+      {
+        "suite": "adversarial_even24",
+        "graphs": 9,
+        "sign_no_mono": {
+          "queries": 63,
+          "sat": 63,
+          "unsat_dual": 0,
+          "all0_sat": 9,
+          "all1_sat": 9,
+          "rand_sat": 45
+        },
+        "sign_plus_not_both_mono": {
+          "queries": 27,
+          "sat": 27,
+          "unsat_dual": 0
+        },
+        "sign_plus_bichrom1": {
+          "queries": 27,
+          "sat": 27,
+          "unsat_dual": 0
+        },
+        "sign_plus_bichrom2": {
+          "queries": 27,
+          "sat": 27,
+          "unsat_dual": 0
+        }
+      }
+    ],
+    "bichrom2_unsat_witnesses": [],
+    "g17_controls": [
+      {
+        "name": "G17_bipartite_even24",
+        "n": 17,
+        "m": 31,
+        "is_2_degenerate": false,
+        "is_23_sparse": false,
+        "sign_no_mono_p0_sat": true,
+        "sign_no_mono_p1_sat": true
+      },
+      {
+        "name": "G17_nonbipartite_even24",
+        "n": 17,
+        "m": 31,
+        "is_2_degenerate": false,
+        "is_23_sparse": false,
+        "sign_no_mono_p0_sat": true,
+        "sign_no_mono_p1_sat": true
+      }
+    ]
+  },
+  "part17b": {
+    "runtime_sec": 0.591,
+    "gap_s2_twinc4_same_sign": {
+      "instances_tested": 100,
+      "sign_no_mono_sat": 100,
+      "direct_extend_ok": 82,
+      "both_mono_a_obstructed": 18,
+      "iff_condition_exact_matches": 100,
+      "not_both_mono_sat": 100,
+      "not_both_mono_extend_ok": 100,
+      "trail_repair_ok": 18
+    },
+    "gap_s1_nontwin_opp_sign": {
+      "instances_tested": 100,
+      "four_signs_sat": {
+        "(0,0)": 100,
+        "(0,1)": 100,
+        "(1,0)": 100,
+        "(1,1)": 100
+      },
+      "four_signs_direct_ext": {
+        "(0,0)": 99,
+        "(0,1)": 72,
+        "(1,0)": 95,
+        "(1,1)": 90
+      },
+      "four_signs_ext_fail": {
+        "(0,1)": 28,
+        "(1,1)": 10,
+        "(1,0)": 5,
+        "(0,0)": 1
+      },
+      "four_signs_trail_repair_ok": {
+        "(0,1)": 28,
+        "(1,1)": 10,
+        "(1,0)": 5,
+        "(0,0)": 1
+      },
+      "i1_vstar_u0_sat": 100,
+      "i1_vstar_u0_ext_ok": 100,
+      "i1_vstar_u1_sat": 100,
+      "i1_vstar_u1_ext_ok": 93,
+      "i1_both_sat": 100,
+      "i1_both_ext_ok": 100
+    }
+  },
+  "part17c": {
+    "runtime_sec": 0.347,
+    "part17c1_total": 300,
+    "part17c1_individual_pass": {
+      "deg2_indep": 170,
+      "no_twinC4_tri_or_common": 207,
+      "all_pivots_twinC4": 110,
+      "no_twodeg_v2_merge": 105,
+      "no_suppressible_v2": 69
+    },
+    "part17c1_cumulative_survivors": {
+      "after_1_deg2_indep": 170,
+      "after_2_all_pivots_twinC4": 98,
+      "after_3_no_suppressible_v2": 63,
+      "after_4_no_twodeg_v2_merge": 63,
+      "after_5_no_twinC4_tri_or_common": 26
+    },
+    "part17c1_survivors_sample": [
+      {
+        "group": "native_even24",
+        "n": 16,
+        "m": 28,
+        "v2_count": 4,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            15
+          ]
+        ]
+      },
+      {
+        "group": "native_even24",
+        "n": 23,
+        "m": 41,
+        "v2_count": 5,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            20,
+            22
+          ]
+        ]
+      },
+      {
+        "group": "native_even24",
+        "n": 12,
+        "m": 20,
+        "v2_count": 4,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      {
+        "group": "native_even24",
+        "n": 34,
+        "m": 62,
+        "v2_count": 6,
+        "edges": null
+      },
+      {
+        "group": "tight_small_V2",
+        "n": 19,
+        "m": 33,
+        "v2_count": 5,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            11,
+            18
+          ]
+        ]
+      }
+    ],
+    "part17c2_targeted": {
+      "trials": 200,
+      "deg2_indep_pass": 115,
+      "deg2_indep_and_twinC4_pivots_pass": 77,
+      "all_5_obstructions_survivors": 2,
+      "suppressible_obstruction_count": 197,
+      "mergeable_obstruction_count": 127,
+      "survivors_sample": [
+        {
+          "trial": 61,
+          "n": 25,
+          "m": 45,
+          "v2_count": 5
+        },
+        {
+          "trial": 101,
+          "n": 18,
+          "m": 32,
+          "v2_count": 4
+        }
+      ]
+    }
+  },
+  "part17d": {
+    "runtime_sec": 1.862,
+    "h126_verification": {
+      "n": 126,
+      "m": 249,
+      "deg_hist": {
+        "2": 3,
+        "4": 123
+      },
+      "is_23_sparse_exact": true,
+      "is_2_degenerate": false,
+      "h123_v4_subgraph_exact": true,
+      "bounded_2lf_status": "capped"
+    },
+    "small_non2deg_sparse23_even24_probe": {
+      "graphs_tested": 40,
+      "min_n": 12,
+      "max_n": 24,
+      "plain_2lf_sat": 40,
+      "plain_2lf_unsat_dual": 0,
+      "sign_no_mono_queries": 200,
+      "sign_no_mono_sat": 200,
+      "sign_no_mono_unsat_dual": 0,
+      "unsat_witnesses": []
+    }
+  }
+}
