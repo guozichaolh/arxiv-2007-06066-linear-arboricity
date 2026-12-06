@@ -1,0 +1,243 @@
+{
+  "seed": 202611066,
+  "runtime_sec": 1.679,
+  "timings_sec": {
+    "part11a_sparsity_and_invariants": 0.416,
+    "part11b_matroid_exchange_chains": 1.037,
+    "part11c_itwinc4_deep_kempe": 0.103,
+    "part11d_henneberg2_subdiv": 0.123
+  },
+  "part11a": {
+    "g_star_22_sparse_la3": {
+      "n": 15,
+      "m": 27,
+      "is_22_sparse": true,
+      "is_23_sparse": false,
+      "min_deg": 3,
+      "max_deg": 4,
+      "cadical_sat": false,
+      "glucose_sat": false
+    },
+    "s23_non2deg": {
+      "graphs_tested": 150,
+      "la2_pass": 150,
+      "fail": []
+    },
+    "two_deg_invariants": {
+      "graphs_tested": 151,
+      "i1_mono": {
+        "queries": 425,
+        "sat": 425,
+        "unsat": 0,
+        "witnesses": []
+      },
+      "all_v2_indep_bichrom": {
+        "queries": 140,
+        "sat": 109,
+        "unsat": 31
+      },
+      "max_indep_v2_bichrom": {
+        "queries": 151,
+        "sat": 120,
+        "unsat": 31,
+        "witnesses": [
+          {
+            "name": "G?rfeg",
+            "n": 8,
+            "m": 13,
+            "full_v2_indep": true,
+            "ind_set": [
+              2,
+              3,
+              4
+            ],
+            "glucose_sat": false
+          },
+          {
+            "name": "hkvst_8v",
+            "n": 8,
+            "m": 13,
+            "full_v2_indep": true,
+            "ind_set": [
+              4,
+              6,
+              7
+            ],
+            "glucose_sat": false
+          },
+          {
+            "name": "found0_n11_m19",
+            "n": 11,
+            "m": 19,
+            "full_v2_indep": true,
+            "ind_set": [
+              8,
+              9,
+              10
+            ],
+            "glucose_sat": false
+          },
+          {
+            "name": "found0_n11_m19_G12_6",
+            "n": 9,
+            "m": 15,
+            "full_v2_indep": true,
+            "ind_set": [
+              6,
+              7,
+              8
+            ],
+            "glucose_sat": false
+          },
+          {
+            "name": "found1_n12_m21",
+            "n": 12,
+            "m": 21,
+            "full_v2_indep": true,
+            "ind_set": [
+              9,
+              10,
+              11
+            ],
+            "glucose_sat": false
+          }
+        ]
+      },
+      "i2_twinc4": {
+        "queries": 38,
+        "sat": 38,
+        "unsat": 0,
+        "witnesses": []
+      }
+    }
+  },
+  "part11b": {
+    "by_group": {
+      "bench_13": {
+        "total": 13,
+        "init_zero": 0,
+        "direct_strict_ok": 8,
+        "plateau_chain_ok": 5,
+        "stuck": 0,
+        "open_steps": 77,
+        "cycle_steps": 0,
+        "max_path_len": 3,
+        "max_cycle_len": 0
+      },
+      "zero_nobad_mince": {
+        "total": 3,
+        "init_zero": 0,
+        "direct_strict_ok": 3,
+        "plateau_chain_ok": 0,
+        "stuck": 0,
+        "open_steps": 14,
+        "cycle_steps": 0,
+        "max_path_len": 4,
+        "max_cycle_len": 0
+      },
+      "k23e_max_40": {
+        "total": 40,
+        "init_zero": 0,
+        "direct_strict_ok": 22,
+        "plateau_chain_ok": 18,
+        "stuck": 0,
+        "open_steps": 196,
+        "cycle_steps": 20,
+        "max_path_len": 7,
+        "max_cycle_len": 6
+      },
+      "nonmax_40": {
+        "total": 40,
+        "init_zero": 0,
+        "direct_strict_ok": 25,
+        "plateau_chain_ok": 15,
+        "stuck": 0,
+        "open_steps": 204,
+        "cycle_steps": 10,
+        "max_path_len": 7,
+        "max_cycle_len": 6
+      },
+      "glued_40": {
+        "total": 40,
+        "init_zero": 0,
+        "direct_strict_ok": 5,
+        "plateau_chain_ok": 35,
+        "stuck": 0,
+        "open_steps": 315,
+        "cycle_steps": 1,
+        "max_path_len": 3,
+        "max_cycle_len": 2
+      },
+      "twinc4_14": {
+        "total": 14,
+        "init_zero": 0,
+        "direct_strict_ok": 10,
+        "plateau_chain_ok": 4,
+        "stuck": 0,
+        "open_steps": 90,
+        "cycle_steps": 1,
+        "max_path_len": 6,
+        "max_cycle_len": 2
+      },
+      "s23_delta3_30": {
+        "total": 30,
+        "init_zero": 0,
+        "direct_strict_ok": 24,
+        "plateau_chain_ok": 6,
+        "stuck": 0,
+        "open_steps": 135,
+        "cycle_steps": 10,
+        "max_path_len": 6,
+        "max_cycle_len": 6
+      }
+    },
+    "total": {
+      "total": 180,
+      "init_zero": 0,
+      "direct_strict_ok": 97,
+      "plateau_chain_ok": 83,
+      "stuck": 0,
+      "open_steps": 1031,
+      "cycle_steps": 42,
+      "max_path_len": 7,
+      "max_cycle_len": 6
+    },
+    "stuck_witnesses": [],
+    "neg_control_g_star": {
+      "status": "STUCK",
+      "phi_rem": 1,
+      "open_steps": 0,
+      "cycle_steps": 6
+    }
+  },
+  "part11c": {
+    "double_g82_connected_2deg": {
+      "n": 30,
+      "m": 54,
+      "is_2_degenerate": true,
+      "p_11_simple_ok": false,
+      "p_11_trail_ok": true,
+      "p_11_trail_len": 10,
+      "w_25_simple_ok": false,
+      "w_25_trail_ok": true,
+      "w_25_trail_len": 10
+    },
+    "g12_multi_state_kempe": {
+      "g12_graphs": 24,
+      "mono_same_states": 0,
+      "simple_ok": 0,
+      "trail_only_ok": 0,
+      "fail": 0,
+      "max_flip_len": 0
+    }
+  },
+  "part11d": {
+    "graphs_tested": 60,
+    "deg3_verts_tested": 240,
+    "has_admissible_pair": 240,
+    "no_admissible_pair": 0,
+    "subdiv_1step_sat": 240,
+    "subdiv_1step_unsat": 0,
+    "unsat_witnesses": []
+  }
+}
