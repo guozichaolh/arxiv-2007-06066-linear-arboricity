@@ -1,0 +1,419 @@
+{
+  "seed": 202616066,
+  "total_runtime_sec": 27.521,
+  "part16a_at_open_cycle_reduction": {
+    "runtime_sec": 0.517,
+    "batches": [
+      {
+        "label": "native_even24_80",
+        "tested": 80,
+        "already_c0_zero": 4,
+        "cleared": 80,
+        "pure_open_cleared": 78,
+        "stuck": 0,
+        "tot_init_cycs": 332,
+        "tot_open_steps": 177,
+        "tot_closed_fallback_steps": 2,
+        "max_steps_per_graph": 5
+      },
+      {
+        "label": "lifted_benchmarks_13",
+        "tested": 13,
+        "already_c0_zero": 1,
+        "cleared": 13,
+        "pure_open_cleared": 13,
+        "stuck": 0,
+        "tot_init_cycs": 53,
+        "tot_open_steps": 37,
+        "tot_closed_fallback_steps": 0,
+        "max_steps_per_graph": 6
+      },
+      {
+        "label": "lifted_phase8c_60",
+        "tested": 60,
+        "already_c0_zero": 3,
+        "cleared": 60,
+        "pure_open_cleared": 56,
+        "stuck": 0,
+        "tot_init_cycs": 209,
+        "tot_open_steps": 127,
+        "tot_closed_fallback_steps": 4,
+        "max_steps_per_graph": 5
+      },
+      {
+        "label": "lifted_high_girth_40",
+        "tested": 40,
+        "already_c0_zero": 6,
+        "cleared": 40,
+        "pure_open_cleared": 40,
+        "stuck": 0,
+        "tot_init_cycs": 62,
+        "tot_open_steps": 50,
+        "tot_closed_fallback_steps": 0,
+        "max_steps_per_graph": 3
+      },
+      {
+        "label": "deep_v4_planted_c0_eq_1",
+        "tested": 40,
+        "already_c0_zero": 0,
+        "cleared": 40,
+        "pure_open_cleared": 39,
+        "stuck": 0,
+        "tot_init_cycs": 40,
+        "tot_open_steps": 39,
+        "tot_closed_fallback_steps": 1,
+        "max_steps_per_graph": 1
+      }
+    ],
+    "h123_negative_control": {
+      "n": 123,
+      "m": 243,
+      "is_2_degenerate": false,
+      "is_23_sparse": true,
+      "v2_count": 0,
+      "orient_sub2reg_init_cycs": 36,
+      "at_open_cleared": false,
+      "at_open_steps": 0
+    }
+  },
+  "part16b_at_i1_and_tube_separation": {
+    "runtime_sec": 6.233,
+    "batches": [
+      {
+        "label": "native_even24_30",
+        "unique_mono": false,
+        "graphs_tested": 30,
+        "unique_mono_unsat_graphs": 0,
+        "states_tested": 120,
+        "simple_path_ok": 120,
+        "trail_only_ok": 0,
+        "fail": 0,
+        "max_trail_len": 6,
+        "max_dist_to_V2": 4
+      },
+      {
+        "label": "native_even24_30_unique_mono",
+        "unique_mono": true,
+        "graphs_tested": 30,
+        "unique_mono_unsat_graphs": 12,
+        "states_tested": 72,
+        "simple_path_ok": 72,
+        "trail_only_ok": 0,
+        "fail": 0,
+        "max_trail_len": 6,
+        "max_dist_to_V2": 4
+      },
+      {
+        "label": "lifted_benchmarks_13",
+        "unique_mono": false,
+        "graphs_tested": 13,
+        "unique_mono_unsat_graphs": 0,
+        "states_tested": 52,
+        "simple_path_ok": 52,
+        "trail_only_ok": 0,
+        "fail": 0,
+        "max_trail_len": 4,
+        "max_dist_to_V2": 3
+      },
+      {
+        "label": "lifted_nonbipartite_meshes_8",
+        "unique_mono": false,
+        "graphs_tested": 8,
+        "unique_mono_unsat_graphs": 0,
+        "states_tested": 32,
+        "simple_path_ok": 32,
+        "trail_only_ok": 0,
+        "fail": 0,
+        "max_trail_len": 5,
+        "max_dist_to_V2": 4
+      },
+      {
+        "label": "lifted_high_girth_30",
+        "unique_mono": false,
+        "graphs_tested": 30,
+        "unique_mono_unsat_graphs": 0,
+        "states_tested": 120,
+        "simple_path_ok": 120,
+        "trail_only_ok": 0,
+        "fail": 0,
+        "max_trail_len": 4,
+        "max_dist_to_V2": 3
+      }
+    ],
+    "tube_k22": [
+      {
+        "L": 5,
+        "n": 15,
+        "m": 25,
+        "v2_count": 5,
+        "dist_to_V2": 3,
+        "states_tested": 20,
+        "simple_path_ok": 20,
+        "trail_only_ok": 0,
+        "fail": 0,
+        "max_trail_len": 3
+      },
+      {
+        "L": 7,
+        "n": 19,
+        "m": 33,
+        "v2_count": 5,
+        "dist_to_V2": 4,
+        "states_tested": 20,
+        "simple_path_ok": 20,
+        "trail_only_ok": 0,
+        "fail": 0,
+        "max_trail_len": 4
+      },
+      {
+        "L": 9,
+        "n": 23,
+        "m": 41,
+        "v2_count": 5,
+        "dist_to_V2": 5,
+        "states_tested": 20,
+        "simple_path_ok": 20,
+        "trail_only_ok": 0,
+        "fail": 0,
+        "max_trail_len": 5
+      },
+      {
+        "L": 12,
+        "n": 29,
+        "m": 53,
+        "v2_count": 5,
+        "dist_to_V2": 6,
+        "states_tested": 20,
+        "simple_path_ok": 20,
+        "trail_only_ok": 0,
+        "fail": 0,
+        "max_trail_len": 6
+      }
+    ],
+    "separation_witnesses": [
+      {
+        "name": "g82",
+        "n": 14,
+        "m": 25,
+        "is_2_degenerate": true,
+        "deg_set": [
+          2,
+          4
+        ],
+        "v2_count": 3,
+        "p": 11,
+        "dist_to_V2": 2,
+        "result": "trail_only",
+        "trail_len": 9
+      },
+      {
+        "name": "g82_tube_L5",
+        "L": 5,
+        "n": 26,
+        "m": 49,
+        "is_2_degenerate": true,
+        "deg_set": [
+          2,
+          4
+        ],
+        "v2_count": 3,
+        "p": 11,
+        "dist_to_V2": 8,
+        "result": "trail_only",
+        "trail_len": 15
+      },
+      {
+        "name": "g82_tube_L7",
+        "L": 7,
+        "n": 30,
+        "m": 57,
+        "is_2_degenerate": true,
+        "deg_set": [
+          2,
+          4
+        ],
+        "v2_count": 3,
+        "p": 11,
+        "dist_to_V2": 10,
+        "result": "trail_only",
+        "trail_len": 17
+      },
+      {
+        "name": "g82_tube_L9",
+        "L": 9,
+        "n": 34,
+        "m": 65,
+        "is_2_degenerate": true,
+        "deg_set": [
+          2,
+          4
+        ],
+        "v2_count": 3,
+        "p": 11,
+        "dist_to_V2": 12,
+        "result": "trail_only",
+        "trail_len": 19
+      },
+      {
+        "name": "g82_tube_L12",
+        "L": 12,
+        "n": 40,
+        "m": 77,
+        "is_2_degenerate": true,
+        "deg_set": [
+          2,
+          4
+        ],
+        "v2_count": 3,
+        "p": 11,
+        "dist_to_V2": 15,
+        "result": "trail_only",
+        "trail_len": 22
+      }
+    ]
+  },
+  "part16c_i1_boundary_g17_and_sparse23": {
+    "runtime_sec": 20.175,
+    "g17_witnesses": [
+      {
+        "name": "G17_bipartite_even24",
+        "n": 17,
+        "m": 31,
+        "deg_set": [
+          2,
+          4
+        ],
+        "p": 16,
+        "is_2_degenerate": false,
+        "is_23_sparse": false,
+        "plain_2lf_sat": true,
+        "I1_at_p_sat_dual": false
+      },
+      {
+        "name": "G17_nonbipartite_even24",
+        "n": 17,
+        "m": 31,
+        "deg_set": [
+          2,
+          4
+        ],
+        "p": 16,
+        "is_2_degenerate": false,
+        "is_23_sparse": false,
+        "plain_2lf_sat": true,
+        "I1_at_p_sat_dual": false
+      }
+    ],
+    "sparse23_non2deg_100": {
+      "count": 100,
+      "n_range": [
+        7,
+        25
+      ],
+      "i1_at_p_sat": 100,
+      "i1_at_p_unsat": 0
+    },
+    "h123_minus_edges_deg2": {
+      "one_edge_deletions": {
+        "tested": 10,
+        "plain_counts": {
+          "capped": 10
+        },
+        "i1_counts": {
+          "skipped_plain_unsat_or_cap": 10
+        }
+      },
+      "two_edge_deletions": {
+        "tested": 10,
+        "plain_counts": {
+          "capped": 10
+        },
+        "i1_counts": {
+          "skipped_plain_unsat_or_cap": 10
+        }
+      }
+    }
+  },
+  "part16d_min_hamming_anatomy_for_i1": {
+    "runtime_sec": 0.594,
+    "states_analyzed": 100,
+    "class_histogram": {
+      "trail_plus_cycles": 2,
+      "single_simple_path": 94,
+      "single_nonsimple_trail": 4
+    },
+    "k_min_histogram": {
+      "1": 2,
+      "2": 22,
+      "3": 28,
+      "4": 20,
+      "5": 18,
+      "6": 4,
+      "7": 2,
+      "8": 2,
+      "9": 1,
+      "15": 1
+    },
+    "components_histogram": {
+      "1": 98,
+      "2": 2
+    },
+    "odd_verts_histogram": {
+      "2": 100
+    },
+    "deg4_in_D_histogram": {
+      "0": 96,
+      "1": 4
+    },
+    "single_trail_also_exists_on_multi_or_cycle": 2,
+    "strictly_multi_component": 0,
+    "examples_by_class": {
+      "trail_plus_cycles": {
+        "case": "g82",
+        "k_min": 9,
+        "components": 2,
+        "odd_verts_count": 2,
+        "deg4_in_D": 0,
+        "cls": "trail_plus_cycles"
+      },
+      "single_simple_path": {
+        "case": "nat_0_0",
+        "k_min": 3,
+        "components": 1,
+        "odd_verts_count": 2,
+        "deg4_in_D": 0,
+        "cls": "single_simple_path"
+      },
+      "single_nonsimple_trail": {
+        "case": "lift_p8c_k23e_max_3_0",
+        "k_min": 5,
+        "components": 1,
+        "odd_verts_count": 2,
+        "deg4_in_D": 1,
+        "cls": "single_nonsimple_trail"
+      }
+    },
+    "multi_or_cycle_samples": [
+      {
+        "case": "g82",
+        "k_min": 9,
+        "components": 2,
+        "odd_verts_count": 2,
+        "deg4_in_D": 0,
+        "cls": "trail_plus_cycles",
+        "single_at_i1_result": "trail_only",
+        "single_at_i1_len": 9
+      },
+      {
+        "case": "g82_tube_L5",
+        "k_min": 15,
+        "components": 2,
+        "odd_verts_count": 2,
+        "deg4_in_D": 0,
+        "cls": "trail_plus_cycles",
+        "single_at_i1_result": "trail_only",
+        "single_at_i1_len": 15
+      }
+    ]
+  }
+}
