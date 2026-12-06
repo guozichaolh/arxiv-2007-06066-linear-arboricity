@@ -1,0 +1,167 @@
+{
+  "seed": 202615066,
+  "runtime_sec": 5.659,
+  "part15a_universal_outdeg_and_balanced_orient": {
+    "total_graphs_tested": 815,
+    "all_outdeg_le2_v4_eq2_ok": true,
+    "all_balanced_in2_out2_ok": true,
+    "fixed_balanced_orient_nobad": {
+      "sat_verified": 549,
+      "unsat_dual_verified": 266,
+      "cycle_flip_recovered": 211,
+      "first_fixed_unsat_sample": {
+        "suite": "benchmarks_13",
+        "case": "I?Bed`gx?",
+        "n": 10,
+        "m": 16,
+        "flip_recovered": true,
+        "flip_trials": 1
+      }
+    },
+    "joint_balanced_orient_c_small": {
+      "checked": 69,
+      "sat_verified": 69,
+      "unsat": 0
+    },
+    "suites": {
+      "benchmarks_13": {
+        "count": 13,
+        "outdeg_le2_v4_eq2_ok": 13,
+        "balanced_in2_out2_ok": 13,
+        "max_reversals_v4": 12,
+        "max_reversals_bal": 5,
+        "fixed_bal_nobad_sat": 11,
+        "fixed_bal_nobad_unsat_dual_verified": 2,
+        "cycle_flip_recovered": 2
+      },
+      "zero_nobad_16": {
+        "count": 16,
+        "outdeg_le2_v4_eq2_ok": 16,
+        "balanced_in2_out2_ok": 16,
+        "max_reversals_v4": 3,
+        "max_reversals_bal": 1,
+        "fixed_bal_nobad_sat": 7,
+        "fixed_bal_nobad_unsat_dual_verified": 9,
+        "cycle_flip_recovered": 9
+      },
+      "meshes_8": {
+        "count": 8,
+        "outdeg_le2_v4_eq2_ok": 8,
+        "balanced_in2_out2_ok": 8,
+        "max_reversals_v4": 36,
+        "max_reversals_bal": 12,
+        "fixed_bal_nobad_sat": 0,
+        "fixed_bal_nobad_unsat_dual_verified": 8,
+        "cycle_flip_recovered": 0
+      },
+      "k23e_maximal_200": {
+        "count": 200,
+        "outdeg_le2_v4_eq2_ok": 200,
+        "balanced_in2_out2_ok": 200,
+        "max_reversals_v4": 3,
+        "max_reversals_bal": 1,
+        "fixed_bal_nobad_sat": 54,
+        "fixed_bal_nobad_unsat_dual_verified": 146,
+        "cycle_flip_recovered": 102
+      },
+      "nonmax_200": {
+        "count": 200,
+        "outdeg_le2_v4_eq2_ok": 200,
+        "balanced_in2_out2_ok": 200,
+        "max_reversals_v4": 7,
+        "max_reversals_bal": 3,
+        "fixed_bal_nobad_sat": 128,
+        "fixed_bal_nobad_unsat_dual_verified": 72,
+        "cycle_flip_recovered": 69
+      },
+      "glued_blocks_100": {
+        "count": 28,
+        "outdeg_le2_v4_eq2_ok": 28,
+        "balanced_in2_out2_ok": 28,
+        "max_reversals_v4": 9,
+        "max_reversals_bal": 3,
+        "fixed_bal_nobad_sat": 0,
+        "fixed_bal_nobad_unsat_dual_verified": 28,
+        "cycle_flip_recovered": 28
+      },
+      "girth5_200": {
+        "count": 200,
+        "outdeg_le2_v4_eq2_ok": 200,
+        "balanced_in2_out2_ok": 200,
+        "max_reversals_v4": 8,
+        "max_reversals_bal": 4,
+        "fixed_bal_nobad_sat": 199,
+        "fixed_bal_nobad_unsat_dual_verified": 1,
+        "cycle_flip_recovered": 1
+      },
+      "girth7_150": {
+        "count": 150,
+        "outdeg_le2_v4_eq2_ok": 150,
+        "balanced_in2_out2_ok": 150,
+        "max_reversals_v4": 11,
+        "max_reversals_bal": 6,
+        "fixed_bal_nobad_sat": 150,
+        "fixed_bal_nobad_unsat_dual_verified": 0,
+        "cycle_flip_recovered": 0
+      }
+    }
+  },
+  "part15b_evenDeg24_reduction_and_eulerian_cycles": {
+    "lifted_2deg_to_even24_count": 37,
+    "lifted_plain_2lf_and_projection_verified": 37,
+    "native_even24_count": 100,
+    "total_even24_graphs": 137,
+    "max_even24_n": 164,
+    "bijection_2lf_to_eulerian_nobad_verified": 137,
+    "hierholzer_fixed_eulerian_nobad": {
+      "sat_verified": 84,
+      "unsat_dual_verified": 53,
+      "cycle_flip_recovered": 45
+    }
+  },
+  "part15c_minimal_counterexample_eliminations": {
+    "twinc4_triangle_cases": {
+      "total": 60,
+      "full_G_2lf_verified": 60,
+      "reduced_G_minus_v1v2_verified": 60
+    },
+    "twinc4_common_outer_nbr_cases": {
+      "total": 60,
+      "full_G_2lf_verified": 60,
+      "H_non_mono_I1_solvable_verified": 60
+    },
+    "natural_pool_twinc4_scan": {
+      "pool_graphs_scanned": 457,
+      "graphs_with_twinc4": 22,
+      "total_twinc4_tuples": 32,
+      "tuples_touching_triangle": 14,
+      "tuples_with_common_outer_nbr": 6
+    }
+  },
+  "part15d_H123_pebble_vs_2deg_and_large_closure": {
+    "H123_family_sparse23_non2deg": {
+      "count": 8,
+      "n": 123,
+      "m": 243,
+      "all_non_2deg_and_23sparse": true,
+      "all_pebble_balanced_in2_out2_orient_ok": 8,
+      "bounded_fixed_orient_status": {
+        "unsat_dual": 8
+      }
+    },
+    "large_2deg_closure_40": {
+      "count": 40,
+      "min_n": 46,
+      "max_n": 105,
+      "max_m": 197,
+      "plain_2lf_verified": 40,
+      "outdeg_le2_v4_eq2_ok": 40,
+      "balanced_in2_out2_ok": 40,
+      "lifted_even24_2lf_verified": 40,
+      "bounded_fixed_bal_nobad_status": {
+        "sat": 19,
+        "unsat_dual": 21
+      }
+    }
+  }
+}
